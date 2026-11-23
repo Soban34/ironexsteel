@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
 
 import { WHATSAPP_CONTACTS } from '../config/contact';
+import { PHONE_CONTACTS } from '../config/contact';
 import { openWhatsApp } from '../lib/whatsapp';
 import { useModal } from '../context/ModalContext';
 import Reveal from '../components/Reveal';
@@ -65,7 +66,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'How do I submit an enquiry?',
-    a: 'Fill in the business enquiry form on this page with your company details, requirement and location, or contact us directly on WhatsApp at +91 9321318080. Our team reviews the information and responds with the appropriate technical and commercial evaluation.',
+    a: 'Fill in the business enquiry form on this page with your company details, requirement and location, or contact the relevant division directly on WhatsApp. Our team reviews the information and responds with the appropriate technical and commercial evaluation.',
   },
   {
     q: 'What information should I include in my enquiry?',
@@ -81,7 +82,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'How can I contact IRONEX?',
-    a: 'Phone: +91 9321318080. Email: sobanbusiness80@gmail.com. You can also message us on WhatsApp from this page for a business enquiry.',
+    a: 'Choose the relevant division: Scrap/Recovery — +91 93244 48080 (WhatsApp); Scaffolding/Access — +91 93210 28080 (WhatsApp); Steel/Supply — +91 93213 18080 (WhatsApp). Email: sobanbusiness80@gmail.com. You can also message us on WhatsApp from this page for a business enquiry.',
   },
 ];
 
@@ -387,7 +388,7 @@ export default function Quote() {
                 <p><strong className="text-[#101820] font-semibold">Office:</strong> Shop No. 08, Sonu Apartment, Kamatha Road, Uran - 400702</p>
                 <p><strong className="text-[#101820] font-semibold">Warehouse:</strong> At Choudhary Market Uttarshiv, Mumbra - Panvel Road, Thane - 400612</p>
                 <p>Other locations can be evaluated according to requirement, quantity and commercial viability.</p>
-                <p className="text-[#101820] font-semibold">Email: <a href="mailto:sobanbusiness80@gmail.com" className="hover:text-[#C66B45] transition-colors">sobanbusiness80@gmail.com</a><br />Phone: <a href="tel:+919321318080" className="hover:text-[#C66B45] transition-colors">+91 9321318080</a></p>
+                <p className="text-[#101820] font-semibold">Email: <a href="mailto:sobanbusiness80@gmail.com" className="hover:text-[#C66B45] transition-colors">sobanbusiness80@gmail.com</a><br />Phone: <a href={`tel:${PHONE_CONTACTS.GENERAL.replace(/\s+/g, '')}`} className="hover:text-[#C66B45] transition-colors">{PHONE_CONTACTS.GENERAL}</a></p>
               </div>
             </div>
             <div className="lg:col-span-7">

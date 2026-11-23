@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Phone, Mail, MapPin } from 'lucide-react';
+import { PHONE_CONTACTS } from '../config/contact';
 
 export default function Footer() {
   return (
@@ -79,7 +80,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={14} className="text-[#C66B45] shrink-0" />
-                <a href="tel:+919321318080" className="text-[13px] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors">+91 9321318080</a>
+                <a href={`tel:${PHONE_CONTACTS.GENERAL.replace(/\s+/g, '')}`} className="text-[13px] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors">{PHONE_CONTACTS.GENERAL}</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={14} className="text-[#C66B45] shrink-0" />
