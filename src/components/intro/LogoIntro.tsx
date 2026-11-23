@@ -10,8 +10,10 @@ export default function LogoIntro({ onComplete }: LogoIntroProps) {
   const [isMobile, setIsMobile] = useState(() =>
     typeof window !== 'undefined' && window.matchMedia('(max-width: 768px)').matches
   );
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
+    setReady(true);
     const mq = window.matchMedia('(max-width: 768px)');
     const onChange = (e: MediaQueryListEvent) => setIsMobile(e.matches);
     mq.addEventListener('change', onChange);
@@ -22,6 +24,8 @@ export default function LogoIntro({ onComplete }: LogoIntroProps) {
     setFading(true);
     setTimeout(onComplete, 1000);
   };
+
+  if (!ready) return null;
 
   return (
     <div

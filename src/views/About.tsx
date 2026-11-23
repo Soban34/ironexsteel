@@ -1,6 +1,8 @@
+'use client';
+
 import HeroBackground from '../components/HeroBackground';
 import aboutHero from '../assets/about.jpg';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { useModal } from '../context/ModalContext';
 import projectImg from '../assets/industrial_project.jpg';
 import heroImg from '../assets/industrial_hero.jpg';
@@ -228,7 +230,7 @@ export default function About() {
             Explore our businesses, operating capabilities and commercial approach&mdash;or speak with our team about a specific requirement.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
-            <Link to="/capabilities" className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Explore Our Businesses</Link>
+            <Link href="/capabilities" className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Explore Our Businesses</Link>
             <button onClick={() => setIsQuoteOpen(true)} className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all">Start A Business Discussion</button>
           </div>
         </div>

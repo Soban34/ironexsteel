@@ -1,7 +1,9 @@
+'use client';
+
 import HeroBackground from '../components/HeroBackground';
 import quoteHero from '../assets/quote.jpg';
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
 
 import { WHATSAPP_CONTACTS } from '../config/contact';
@@ -315,8 +317,8 @@ export default function Quote() {
 
               <div className="flex flex-col gap-3">
                 <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-6 py-3.5 hover:bg-[#D47B55] transition-colors text-center">Request Company Profile</button>
-                <Link to="/capabilities/scrap-imports" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-6 py-3.5 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Submit Overseas Scrap Offer</Link>
-                <Link to="/capabilities/scaffolding-exports" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-6 py-3.5 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Request Scaffolding Export Quote</Link>
+                <Link href="/capabilities/scrap-imports" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-6 py-3.5 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Submit Overseas Scrap Offer</Link>
+                <Link href="/capabilities/scaffolding-exports" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-6 py-3.5 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Request Scaffolding Export Quote</Link>
               </div>
 
               {/* 06 — CORPORATE & PROCUREMENT ENQUIRIES */}

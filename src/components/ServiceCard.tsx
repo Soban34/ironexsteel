@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 
 interface ServiceCategory {
   name: string;
@@ -80,7 +80,7 @@ export default function ServiceCard({ image, title, description, path, icon, cat
 
         {/* Explore Services Link */}
         <Link
-          to={path}
+          href={path}
           className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-primary group-hover:text-secondary transition-colors mt-8 focus:outline-none pt-4 border-t border-gray-100"
         >
           <span>{buttonText || 'Read More'}</span>

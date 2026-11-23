@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { Phone, Mail, MapPin } from 'lucide-react';
 
 export default function Footer() {
@@ -10,7 +10,7 @@ export default function Footer() {
           
           {/* Brand */}
           <div className="lg:col-span-4 space-y-5">
-            <Link to="/" className="flex items-center gap-2.5">
+            <Link href="/" className="flex items-center gap-2.5">
               <img
                 src="/ironex-logo.png"
                 alt="IRONEX"
@@ -36,7 +36,7 @@ export default function Footer() {
                 { name: 'Fabrication & Civil', path: '/capabilities/fabrication' },
               ].map((link) => (
                 <li key={link.name}>
-                  <Link to={link.path} className="text-[13px] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors duration-300">
+                  <Link href={link.path} className="text-[13px] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors duration-300">
                     {link.name}
                   </Link>
                 </li>
@@ -54,7 +54,7 @@ export default function Footer() {
                 { name: 'Contact', path: '/quote' },
               ].map((link) => (
                 <li key={link.name}>
-                  <Link to={link.path} className="text-[13px] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors duration-300">
+                  <Link href={link.path} className="text-[13px] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors duration-300">
                     {link.name}
                   </Link>
                 </li>

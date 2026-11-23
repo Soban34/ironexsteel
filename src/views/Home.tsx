@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+'use client';
+
+import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -27,16 +29,16 @@ const heroImages = [
   { src: homeCorporate, alt: 'Indian infrastructure construction site' },
 ];
 
-import allcargoLogo from '/logos/allcargo.png';
-import bpclLogo from '/logos/bpcl.png';
-import ongcLogo from '/logos/ongc.png';
-import lodhaLogo from '/logos/lodha.png';
-import runwalLogo from '/logos/runwal.png';
-import tacImgLogo from '/logos/tata.svg';
-import relianceLogo from '/logos/reliance.svg';
-import jswLogo from '/logos/jsw.png';
-import lntLogo from '/logos/lnt.png';
-import jnptLogo from '/logos/jnpt.png';
+const allcargoLogo = '/logos/allcargo.png';
+const bpclLogo = '/logos/bpcl.png';
+const ongcLogo = '/logos/ongc.png';
+const lodhaLogo = '/logos/lodha.png';
+const runwalLogo = '/logos/runwal.png';
+const tacImgLogo = '/logos/tata.svg';
+const relianceLogo = '/logos/reliance.svg';
+const jswLogo = '/logos/jsw.png';
+const lntLogo = '/logos/lnt.png';
+const jnptLogo = '/logos/jnpt.png';
 
 export default function Home() {
   const { setIsQuoteOpen } = useModal();
@@ -152,7 +154,7 @@ export default function Home() {
                 <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors duration-300">
                   Discuss Your Requirement
                 </button>
-                <Link to="/capabilities" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all duration-300 text-center">
+                <Link href="/capabilities" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all duration-300 text-center">
                   Explore Our Businesses
                 </Link>
               </div>
@@ -179,7 +181,7 @@ export default function Home() {
               { num: '03', label: 'Material In', title: 'Construction Material & Steel Supply', desc: 'IRONEX supplies steel, structural sections, pipes, plates, TMT, roofing systems and other construction materials for industrial, contractor and project requirements.', tagline: 'Procurement is not complete when the order is placed. It is complete when the requirement is fulfilled.', cta: 'Explore Material Supply', path: '/capabilities/steel', img: heroImg },
             ].map((biz, idx) => (
               <Reveal key={idx} delay={idx * 0.1} className="biz-card md:flex-1">
-                <Link to={biz.path} className="group block h-full bg-[#07101A] p-6 sm:p-8 lg:p-10 text-left transition-all duration-500 relative overflow-hidden min-h-[320px] sm:min-h-[420px] flex flex-col">
+                <Link href={biz.path} className="group block h-full bg-[#07101A] p-6 sm:p-8 lg:p-10 text-left transition-all duration-500 relative overflow-hidden min-h-[320px] sm:min-h-[420px] flex flex-col">
                   <div className="absolute inset-0">
                     <img src={biz.img} alt="" className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#07101A]/55 via-[#07101A]/22 to-[#07101A]/8 group-hover:from-[#07101A]/65 group-hover:via-[#07101A]/28 group-hover:to-[#07101A]/10 transition-all duration-500" />

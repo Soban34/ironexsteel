@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+'use client';
+
+import Link from 'next/link';
 import { Wrench, Layers, Building, TrendingUp, ArrowRight } from 'lucide-react';
 import demolitionImg from '../assets/demolition.jpg';
 import scaffoldingImg from '../assets/scaffolding.jpg';
@@ -86,7 +88,7 @@ export default function Capabilities() {
             {divisions.map((div) => {
               const Icon = div.icon;
               return (
-                <Link key={div.num} to={div.path} className="group block bg-[#F3F0E9] overflow-hidden hover:bg-[#07101A] transition-all duration-500 relative">
+                <Link key={div.num} href={div.path} className="group block bg-[#F3F0E9] overflow-hidden hover:bg-[#07101A] transition-all duration-500 relative">
                   {/* Image */}
                   <div className="h-56 overflow-hidden relative">
                     <img src={div.img} alt={div.title} className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
@@ -250,7 +252,7 @@ export default function Capabilities() {
                   <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
                 ))}
               </div>
-              <Link to="/capabilities/fabrication" className="inline-flex items-center gap-2 mt-6 text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] hover:gap-3 transition-all">Explore Fabrication &amp; Civil<ArrowRight size={14} /></Link>
+              <Link href="/capabilities/fabrication" className="inline-flex items-center gap-2 mt-6 text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] hover:gap-3 transition-all">Explore Fabrication &amp; Civil<ArrowRight size={14} /></Link>
             </div>
             <div className="bg-[#F3F0E9] p-8">
               <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] mb-3">Civil &amp; Industrial Works</h3>

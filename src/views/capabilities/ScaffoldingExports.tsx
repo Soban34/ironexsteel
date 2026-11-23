@@ -1,8 +1,10 @@
+'use client';
+
 import HeroBackground from '../../components/HeroBackground';
 import scaffoldingImg from '../../assets/scaffolding_01.jpg';
 import scaffoldingImg2 from '../../assets/scaffolding_02.jpg';
 import scaffoldingImg3 from '../../assets/scaffolding_03.jpg';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
@@ -141,7 +143,7 @@ export default function ScaffoldingExports() {
             <div className="lg:col-span-6 flex flex-col gap-4">
               <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Request Scaffolding Export Quote</button>
               <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCAFFOLDING, WHATSAPP_MESSAGES.SCAFFOLDING_DEFAULT)} className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Become An International Distributor</button>
-              <Link to="/capabilities/scaffolding" className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] text-center py-2 hover:tracking-[0.2em] transition-all">&larr; Back To Scaffolding &amp; Formwork</Link>
+              <Link href="/capabilities/scaffolding" className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] text-center py-2 hover:tracking-[0.2em] transition-all">&larr; Back To Scaffolding &amp; Formwork</Link>
             </div>
           </div>
         </div>

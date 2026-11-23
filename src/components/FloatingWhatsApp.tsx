@@ -1,10 +1,10 @@
-import { useLocation } from 'react-router-dom';
+import { usePathname } from 'next/navigation';
 import { WHATSAPP_CONTACTS, WHATSAPP_MESSAGES } from '../config/contact';
 import { openWhatsApp, getWhatsAppForRoute } from '../lib/whatsapp';
 
 export default function FloatingWhatsApp() {
-  const location = useLocation();
-  const division = getWhatsAppForRoute(location.pathname);
+  const pathname = usePathname() ?? '/';
+  const division = getWhatsAppForRoute(pathname);
 
   const handleClick = () => {
     const phone = WHATSAPP_CONTACTS[division];

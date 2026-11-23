@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useRef, useState } from 'react';
 import HeroBackground from '../../components/HeroBackground';
 import scaffoldingImg from '../../assets/scaffolding_01.jpg';
@@ -10,7 +12,7 @@ import constructionImg from '../../assets/peb_construction.jpg';
 import infraImg from '../../assets/pexels_steel_structure.jpg';
 import commercialImg from '../../assets/home_02.jpg';
 import maintenanceImg from '../../assets/pexels_welding.jpg';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
@@ -390,7 +392,7 @@ export default function ScaffoldingFormwork() {
           </div>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
             <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Discuss Your Project</button>
-            <Link to="/quote#enquiry" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
+            <Link href="/quote#enquiry" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
           </div>
         </div>
       </section>
@@ -439,8 +441,8 @@ export default function ScaffoldingFormwork() {
             </div>
             <div className="lg:col-span-6 flex flex-col gap-4">
               <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Send Requirement</button>
-              <Link to="/quote#enquiry" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
-              <Link to="/capabilities/scaffolding-exports" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore Scaffolding Exports</Link>
+              <Link href="/quote#enquiry" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
+              <Link href="/capabilities/scaffolding-exports" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore Scaffolding Exports</Link>
               <p className="text-[13px] text-[#F4F1EA]/45 font-body leading-relaxed mt-2">Scaffolding Exports is a dedicated ACCESS category for international buyers and distributors.</p>
             </div>
           </div>

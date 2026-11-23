@@ -1,8 +1,10 @@
+'use client';
+
 import HeroBackground from '../../components/HeroBackground';
 import scrap1 from '../../assets/scrap_01.jpg';
 import scrap2 from '../../assets/scrap_02.jpg';
 import scrap3 from '../../assets/scrap_03.jpg';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
@@ -152,7 +154,7 @@ export default function ScrapImports() {
             <div className="lg:col-span-6 flex flex-col gap-4">
               <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Submit Overseas Scrap Offer</button>
               <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCRAP, WHATSAPP_MESSAGES.SCRAP_DEFAULT)} className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Discuss Import Opportunities</button>
-              <Link to="/capabilities/scrap" className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] text-center py-2 hover:tracking-[0.2em] transition-all">&larr; Back To Scrap Procurement</Link>
+              <Link href="/capabilities/scrap" className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] text-center py-2 hover:tracking-[0.2em] transition-all">&larr; Back To Scrap Procurement</Link>
             </div>
           </div>
         </div>

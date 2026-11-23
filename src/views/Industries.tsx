@@ -1,3 +1,5 @@
+'use client';
+
 import HeroBackground from '../components/HeroBackground';
 import industriesHero from '../assets/industries.jpg';
 import { Building2, Layers, Workflow, Anchor, TrendingUp, Zap, Truck, Cpu, ArrowRight } from 'lucide-react';

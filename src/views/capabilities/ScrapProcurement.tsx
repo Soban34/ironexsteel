@@ -1,5 +1,7 @@
+'use client';
+
 import HeroBackground from '../../components/HeroBackground';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
@@ -384,7 +386,7 @@ export default function ScrapProcurement() {
             </div>
             <div className="lg:col-span-6 flex flex-col gap-4">
               <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Submit Scrap Details</button>
-              <Link to="/capabilities/scrap-imports" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore International Scrap Imports</Link>
+              <Link href="/capabilities/scrap-imports" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore International Scrap Imports</Link>
               <p className="text-[13px] text-[#6B6560] font-body leading-relaxed mt-2">International Scrap Imports is a dedicated RECOVER category for overseas sourcing opportunities.</p>
             </div>
           </div>

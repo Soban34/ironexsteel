@@ -1,3 +1,5 @@
+'use client';
+
 import HeroBackground from '../components/HeroBackground';
 import clientsHero from '../assets/clients.jpg';
 import { useModal } from '../context/ModalContext';

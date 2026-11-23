@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import ContactForm from './ContactForm';
 import { useModal } from '../context/ModalContext';
@@ -9,12 +10,12 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const { isQuoteOpen, setIsQuoteOpen } = useModal();
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
-  const location = useLocation();
+  const pathname = usePathname() ?? '/';
 
   useEffect(() => {
     setIsOpen(false);
     setActiveDropdown(null);
-  }, [location]);
+  }, [pathname]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -42,9 +43,9 @@ export default function Navbar() {
   const divisionPaths = ['/capabilities/scrap', '/capabilities/scaffolding', '/capabilities/steel'];
   const isActiveLink = (path: string) => {
     if (path === '/capabilities') {
-      return location.pathname.startsWith('/capabilities') && !divisionPaths.includes(location.pathname);
+      return pathname.startsWith('/capabilities') && !divisionPaths.includes(pathname);
     }
-    return location.pathname === path;
+    return pathname === path;
   };
   const navFont = "[font-family:'Inter',system-ui,sans-serif]";
   const navItemBase = `relative flex items-center px-2.5 py-1.5 text-[12px] font-normal uppercase tracking-[0.06em] transition-colors duration-300 ${navFont}`;
@@ -64,7 +65,7 @@ export default function Navbar() {
           <div className="flex justify-between items-center h-full">
             
             {/* Left: Logo */}
-            <Link to="/" className="flex items-center gap-2.5 group focus:outline-none shrink-0">
+            <Link href="/" className="flex items-center gap-2.5 group focus:outline-none shrink-0">
               <img
                 src="/ironex-logo.png"
                 alt="IRONEX"
@@ -87,7 +88,7 @@ export default function Navbar() {
                 >
                   {link.dropdown ? (
                     <Link
-                      to={link.path}
+                      href={link.path}
                       className={`${navItemBase} gap-1 ${activeCls}`}
                     >
                       {link.name}
@@ -96,7 +97,7 @@ export default function Navbar() {
                     </Link>
                   ) : (
                     <Link
-                      to={link.path}
+                      href={link.path}
                       className={`${navItemBase} ${activeCls}`}
                     >
                       {link.name}
@@ -111,7 +112,7 @@ export default function Navbar() {
                         {link.dropdown.map((sub) => (
                           <Link
                             key={sub.name}
-                            to={sub.path}
+                            href={sub.path}
                             className={`block px-5 py-2 text-[12px] font-normal uppercase tracking-[0.06em] text-[#F4F1EA]/50 hover:text-[#C66B45] hover:bg-white/[0.03] transition-all duration-200 ${navFont}`}
                           >
                             {sub.name}
@@ -128,7 +129,7 @@ export default function Navbar() {
             {/* Right: CTA */}
             <div className="hidden lg:flex items-center">
               <Link
-                to="/quote"
+                href="/quote"
                 className="px-5 py-2 text-[10.5px] font-bold uppercase tracking-[0.12em] bg-[#C66B45] text-[#F4F1EA] hover:bg-[#D47B55] transition-colors duration-300 whitespace-nowrap"
               >
                 Discuss Your Requirement
@@ -190,7 +191,7 @@ export default function Navbar() {
                       {link.dropdown.map((sub) => (
                         <Link
                           key={sub.name}
-                          to={sub.path}
+                          href={sub.path}
                           onClick={() => setIsOpen(false)}
                           className={`block pl-8 pr-5 py-2 text-[11.5px] font-normal uppercase tracking-[0.06em] text-[#F4F1EA]/35 hover:text-[#C66B45] transition-colors ${navFont}`}
                         >
@@ -201,7 +202,7 @@ export default function Navbar() {
                   </>
                 ) : (
                   <Link
-                    to={link.path}
+                    href={link.path}
                     onClick={() => setIsOpen(false)}
                     className={`relative block px-5 py-2.5 text-[12.5px] font-normal uppercase tracking-[0.06em] transition-colors border-b border-white/[0.04] ${activeCls} ${navFont}`}
                   >
@@ -216,7 +217,7 @@ export default function Navbar() {
 
           <div className="px-5 py-5 border-t border-white/[0.06]">
             <Link
-              to="/quote"
+              href="/quote"
               onClick={() => setIsOpen(false)}
               className="block w-full py-3 text-center text-[10.5px] font-bold uppercase tracking-[0.12em] bg-[#C66B45] text-[#F4F1EA] hover:bg-[#D47B55] transition-colors"
             >
