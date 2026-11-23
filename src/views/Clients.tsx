@@ -1,9 +1,9 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-import clientsHero from '../assets/clients.jpg';
+const clientsHero = '/assets/clients.jpg';
 import { useModal } from '../context/ModalContext';
-import pebImg from '../assets/peb_construction.jpg';
+const pebImg = '/assets/peb_construction.jpg';
 
 export default function Clients() {
   const { setIsQuoteOpen } = useModal();

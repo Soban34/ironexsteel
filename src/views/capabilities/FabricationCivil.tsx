@@ -3,13 +3,13 @@
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { WHATSAPP_CONTACTS, WHATSAPP_MESSAGES } from '../../config/contact';
-import factoryImg from '../../assets/about_factory.jpg';
-import pebImg from '../../assets/peb_construction.jpg';
+const factoryImg = '/assets/about_factory.jpg';
+const pebImg = '/assets/peb_construction.jpg';
 import HeroBackground from '../../components/HeroBackground';
-import fab1 from '../../assets/fab_01.jpg';
-import fab2 from '../../assets/fab_02.jpg';
-import fab3 from '../../assets/fab_03.jpg';
-import fab4 from '../../assets/fab_04.jpg';
+const fab1 = '/assets/fab_01.jpg';
+const fab2 = '/assets/fab_02.jpg';
+const fab3 = '/assets/fab_03.jpg';
+const fab4 = '/assets/fab_04.jpg';
 
 const heroImages = [
   { src: fab1, alt: 'Welder at work in a modern facility' },

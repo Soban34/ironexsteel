@@ -1,14 +1,14 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-import industriesHero from '../assets/industries.jpg';
+const industriesHero = '/assets/industries.jpg';
 import { Building2, Layers, Workflow, Anchor, TrendingUp, Zap, Truck, Cpu, ArrowRight } from 'lucide-react';
 import { useModal } from '../context/ModalContext';
-import factoryImg from '../assets/about_factory.jpg';
-import projectImg from '../assets/industrial_project.jpg';
-import pebImg from '../assets/peb_construction.jpg';
-import heroImg from '../assets/industrial_hero.jpg';
-import demolitionImg from '../assets/demolition.jpg';
+const factoryImg = '/assets/about_factory.jpg';
+const projectImg = '/assets/industrial_project.jpg';
+const pebImg = '/assets/peb_construction.jpg';
+const heroImg = '/assets/industrial_hero.jpg';
+const demolitionImg = '/assets/demolition.jpg';
 
 export default function Industries() {
   const { setIsQuoteOpen } = useModal();

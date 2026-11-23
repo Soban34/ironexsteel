@@ -1,11 +1,11 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-import aboutHero from '../assets/about.jpg';
+const aboutHero = '/assets/about.jpg';
 import Link from 'next/link';
 import { useModal } from '../context/ModalContext';
-import projectImg from '../assets/industrial_project.jpg';
-import heroImg from '../assets/industrial_hero.jpg';
+const projectImg = '/assets/industrial_project.jpg';
+const heroImg = '/assets/industrial_hero.jpg';
 import Reveal from '../components/Reveal';
 
 export default function About() {

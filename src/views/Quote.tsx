@@ -1,7 +1,7 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-import quoteHero from '../assets/quote.jpg';
+const quoteHero = '/assets/quote.jpg';
 import { useState } from 'react';
 import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';

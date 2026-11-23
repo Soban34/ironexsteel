@@ -2,16 +2,16 @@
 
 import { useEffect, useRef, useState } from 'react';
 import HeroBackground from '../../components/HeroBackground';
-import scaffoldingImg from '../../assets/scaffolding_01.jpg';
-import scaffoldingImg2 from '../../assets/scaffolding_02.jpg';
-import scaffoldingImg3 from '../../assets/scaffolding_03.jpg';
-import scaffoldingImg4 from '../../assets/scaffolding_04.jpg';
-import plantImg from '../../assets/industrial_project.jpg';
-import warehouseImg from '../../assets/pexels_warehouse.jpg';
-import constructionImg from '../../assets/peb_construction.jpg';
-import infraImg from '../../assets/pexels_steel_structure.jpg';
-import commercialImg from '../../assets/home_02.jpg';
-import maintenanceImg from '../../assets/pexels_welding.jpg';
+const scaffoldingImg = '/assets/scaffolding_01.jpg';
+const scaffoldingImg2 = '/assets/scaffolding_02.jpg';
+const scaffoldingImg3 = '/assets/scaffolding_03.jpg';
+const scaffoldingImg4 = '/assets/scaffolding_04.jpg';
+const plantImg = '/assets/industrial_project.jpg';
+const warehouseImg = '/assets/pexels_warehouse.jpg';
+const constructionImg = '/assets/peb_construction.jpg';
+const infraImg = '/assets/pexels_steel_structure.jpg';
+const commercialImg = '/assets/home_02.jpg';
+const maintenanceImg = '/assets/pexels_welding.jpg';
 import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';

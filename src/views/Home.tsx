@@ -12,15 +12,15 @@ import Reveal from '../components/Reveal';
 import OperatingMap from '../components/OperatingMap';
 
 
-import heroImg from '../assets/industrial_hero.jpg';
-import factoryImg from '../assets/about_factory.jpg';
-import scaffoldingImg from '../assets/scaffolding.jpg';
-import demolitionImg from '../assets/demolition.jpg';
+const heroImg = '/assets/industrial_hero.jpg';
+const factoryImg = '/assets/about_factory.jpg';
+const scaffoldingImg = '/assets/scaffolding.jpg';
+const demolitionImg = '/assets/demolition.jpg';
 import HeroBackground from '../components/HeroBackground';
-import homeRecovery from '../assets/home_recovery_1.jpg';
-import homeAccess from '../assets/home_access_1.jpg';
-import homeSupply from '../assets/home_supply_1.jpg';
-import homeCorporate from '../assets/home_corporate_1.jpg';
+const homeRecovery = '/assets/home_recovery_1.jpg';
+const homeAccess = '/assets/home_access_1.jpg';
+const homeSupply = '/assets/home_supply_1.jpg';
+const homeCorporate = '/assets/home_corporate_1.jpg';
 
 const heroImages = [
   { src: homeRecovery, alt: 'Demolition excavator clearing a structure for material recovery' },
