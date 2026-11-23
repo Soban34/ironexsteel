@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import Link from 'next/link';
+import { imgDims } from '../lib/imageDims';
 
 interface ServiceCategory {
   name: string;
@@ -25,6 +26,9 @@ export default function ServiceCard({ image, title, description, path, icon, cat
         <img
           src={image}
           alt={title}
+          {...imgDims(image)}
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {/* Subtle Dark Overlay */}

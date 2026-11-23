@@ -1,9 +1,9 @@
 'use client';
 
 import HeroBackground from '../../components/HeroBackground';
-const scaffoldingImg = '/assets/scaffolding_01.jpg';
-const scaffoldingImg2 = '/assets/scaffolding_02.jpg';
-const scaffoldingImg3 = '/assets/scaffolding_03.jpg';
+const scaffoldingImg = '/assets/scaffolding_01.webp';
+const scaffoldingImg2 = '/assets/scaffolding_02.webp';
+const scaffoldingImg3 = '/assets/scaffolding_03.webp';
 import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';

@@ -5,13 +5,29 @@ import Providers from './providers';
 import '../index.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://ironex-steel.vercel.app'),
   title: {
     default: 'IRONEX Steel & Infra LLP | Industrial Procurement & Infrastructure',
     template: '%s | IRONEX Steel & Infra LLP',
   },
   description:
     'Integrated industrial company operating across scrap procurement, scaffolding systems, steel and material supply, structural fabrication and civil works. 21+ years of operating experience.',
+  alternates: { canonical: '/' },
   icons: { icon: '/ironex-logo.png' },
+  openGraph: {
+    type: 'website',
+    siteName: 'IRONEX Steel & Infra LLP',
+    title: 'IRONEX Steel & Infra LLP | Industrial Procurement & Infrastructure',
+    description:
+      'Integrated industrial company operating across scrap procurement, scaffolding systems, steel and material supply, structural fabrication and civil works.',
+    url: 'https://ironex-steel.vercel.app/',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'IRONEX Steel & Infra LLP | Industrial Procurement & Infrastructure',
+    description:
+      'Integrated industrial company operating across scrap procurement, scaffolding systems, steel and material supply, structural fabrication and civil works.',
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

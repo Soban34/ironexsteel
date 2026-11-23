@@ -1,9 +1,9 @@
 'use client';
 
 import HeroBackground from '../../components/HeroBackground';
-const scrap1 = '/assets/scrap_01.jpg';
-const scrap2 = '/assets/scrap_02.jpg';
-const scrap3 = '/assets/scrap_03.jpg';
+const scrap1 = '/assets/scrap_01.webp';
+const scrap2 = '/assets/scrap_02.webp';
+const scrap3 = '/assets/scrap_03.webp';
 import Link from 'next/link';
 import Reveal from '../../components/Reveal';
 import { useModal } from '../../context/ModalContext';

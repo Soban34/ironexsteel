@@ -2,28 +2,29 @@
 
 import Link from 'next/link';
 import { Wrench, Layers, Building, TrendingUp, ArrowRight } from 'lucide-react';
-const demolitionImg = '/assets/demolition.jpg';
-const scaffoldingImg = '/assets/scaffolding.jpg';
-const heroImg = '/assets/industrial_hero.jpg';
-const factoryImg = '/assets/about_factory.jpg';
+const demolitionImg = '/assets/demolition.webp';
+const scaffoldingImg = '/assets/scaffolding.webp';
+const heroImg = '/assets/industrial_hero.webp';
+const factoryImg = '/assets/about_factory.webp';
 import HeroBackground from '../components/HeroBackground';
 import Reveal from '../components/Reveal';
-const scrap1 = '/assets/scrap_01.jpg';
-const scrap2 = '/assets/scrap_02.jpg';
-const scrap3 = '/assets/scrap_03.jpg';
-const scrap4 = '/assets/scrap_04.jpg';
-const scaf1 = '/assets/scaffolding_01.jpg';
-const scaf2 = '/assets/scaffolding_02.jpg';
-const scaf3 = '/assets/scaffolding_03.jpg';
-const scaf4 = '/assets/scaffolding_04.jpg';
-const steel1 = '/assets/steel_01.jpg';
-const steel2 = '/assets/steel_02.jpg';
-const steel3 = '/assets/steel_03.jpg';
-const steel4 = '/assets/steel_04.jpg';
-const fab1 = '/assets/fab_01.jpg';
-const fab2 = '/assets/fab_02.jpg';
-const fab3 = '/assets/fab_03.jpg';
-const fab4 = '/assets/fab_04.jpg';
+import { imgDims } from '../lib/imageDims';
+const scrap1 = '/assets/scrap_01.webp';
+const scrap2 = '/assets/scrap_02.webp';
+const scrap3 = '/assets/scrap_03.webp';
+const scrap4 = '/assets/scrap_04.webp';
+const scaf1 = '/assets/scaffolding_01.webp';
+const scaf2 = '/assets/scaffolding_02.webp';
+const scaf3 = '/assets/scaffolding_03.webp';
+const scaf4 = '/assets/scaffolding_04.webp';
+const steel1 = '/assets/steel_01.webp';
+const steel2 = '/assets/steel_02.webp';
+const steel3 = '/assets/steel_03.webp';
+const steel4 = '/assets/steel_04.webp';
+const fab1 = '/assets/fab_01.webp';
+const fab2 = '/assets/fab_02.webp';
+const fab3 = '/assets/fab_03.webp';
+const fab4 = '/assets/fab_04.webp';
 
 const heroImages = [
   { src: scrap1, alt: 'Scrap yard with claw excavator' },
@@ -91,7 +92,7 @@ export default function Capabilities() {
                 <Link key={div.num} href={div.path} className="group block bg-[#F3F0E9] overflow-hidden hover:bg-[#07101A] transition-all duration-500 relative">
                   {/* Image */}
                   <div className="h-56 overflow-hidden relative">
-                    <img src={div.img} alt={div.title} className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
+                    <img src={div.img} alt={div.title} {...imgDims(div.img)} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <div className="absolute inset-0 bg-[#07101A]/30 group-hover:bg-[#07101A]/60 transition-all duration-500" />
                     <span className="absolute top-4 left-4 text-5xl font-extrabold text-white/20">{div.num}</span>
                   </div>
@@ -136,8 +137,13 @@ export default function Capabilities() {
               </div>
             </div>
             <div className="lg:col-span-7 grid grid-cols-2 gap-px bg-[#F4F1EA]/10">
-              {[heroImg, factoryImg, scaf3, steel3].map((src, i) => (
-                <img key={i} src={src} alt="" className="w-full h-56 sm:h-72 object-cover" />
+              {[
+                { src: heroImg, alt: 'Industrial facility' },
+                { src: factoryImg, alt: 'Factory operations' },
+                { src: scaf3, alt: 'Scaffolding system' },
+                { src: steel3, alt: 'Structural steel sections' },
+              ].map(({ src, alt }) => (
+                <img key={src} src={src} alt={alt} {...imgDims(src)} loading="lazy" decoding="async" className="w-full h-56 sm:h-72 object-cover" />
               ))}
             </div>
           </div>
@@ -298,7 +304,7 @@ export default function Capabilities() {
             {proofImages.map((p, i) => (
               <Reveal key={i} delay={i * 0.05}>
                 <div className="relative overflow-hidden bg-[#07101A] group">
-                  <img src={p.src} alt={p.alt} className="w-full h-44 sm:h-52 object-cover opacity-80 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-700" />
+                  <img src={p.src} alt={p.alt} {...imgDims(p.src)} loading="lazy" decoding="async" className="w-full h-44 sm:h-52 object-cover opacity-80 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-700" />
                   <span className="absolute bottom-3 left-3 text-[11px] font-bold uppercase tracking-[0.15em] text-[#F4F1EA] bg-[#07101A]/70 px-2 py-1">{p.alt}</span>
                 </div>
               </Reveal>

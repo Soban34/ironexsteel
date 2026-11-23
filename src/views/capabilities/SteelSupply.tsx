@@ -5,10 +5,10 @@ import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { WHATSAPP_CONTACTS, WHATSAPP_MESSAGES } from '../../config/contact';
 import HeroBackground from '../../components/HeroBackground';
-const steel1 = '/assets/steel_01.jpg';
-const steel2 = '/assets/steel_02.jpg';
-const steel3 = '/assets/steel_03.jpg';
-const steel4 = '/assets/steel_04.jpg';
+const steel1 = '/assets/steel_01.webp';
+const steel2 = '/assets/steel_02.webp';
+const steel3 = '/assets/steel_03.webp';
+const steel4 = '/assets/steel_04.webp';
 import Reveal from '../../components/Reveal';
 
 const heroImages = [

@@ -1,12 +1,13 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-const aboutHero = '/assets/about.jpg';
+const aboutHero = '/assets/about.webp';
 import Link from 'next/link';
 import { useModal } from '../context/ModalContext';
-const projectImg = '/assets/industrial_project.jpg';
-const heroImg = '/assets/industrial_hero.jpg';
+const projectImg = '/assets/industrial_project.webp';
+const heroImg = '/assets/industrial_hero.webp';
 import Reveal from '../components/Reveal';
+import { imgDims } from '../lib/imageDims';
 
 export default function About() {
   const { setIsQuoteOpen } = useModal();
@@ -56,7 +57,7 @@ export default function About() {
               </div>
             </div>
             <div className="lg:col-span-5">
-              <img src={projectImg} alt="Industrial complex" className="w-full aspect-[4/3] object-cover" />
+              <img src={projectImg} alt="Industrial complex" {...imgDims(projectImg)} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover" />
             </div>
           </div>
         </div>
@@ -169,7 +170,7 @@ export default function About() {
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
             <div className="lg:col-span-5">
-              <img src={heroImg} alt="Heavy engineering" className="w-full aspect-[4/3] object-cover" />
+              <img src={heroImg} alt="Heavy engineering" {...imgDims(heroImg)} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover" />
             </div>
             <div className="lg:col-span-7 space-y-6">
               <span className="eyebrow block mb-4">Our Geographical Advantage</span>
@@ -220,7 +221,7 @@ export default function About() {
 
       {/* 08 — ABOUT CTA */}
       <section className="py-24 bg-[#07101A] relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10"><img src={projectImg} alt="" className="w-full h-full object-cover" /></div>
+        <div className="absolute inset-0 opacity-10"><img src={projectImg} alt="Industrial project site" {...imgDims(projectImg)} loading="lazy" decoding="async" className="w-full h-full object-cover" /></div>
         <div className="absolute inset-0 bg-[#07101A]/70" />
         <div className="max-w-[900px] mx-auto px-5 sm:px-8 relative z-10 text-center space-y-8">
           <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">

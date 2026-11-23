@@ -8,11 +8,11 @@ import { openWhatsApp } from '../../lib/whatsapp';
 import { WHATSAPP_CONTACTS, WHATSAPP_MESSAGES } from '../../config/contact';
 
 const heroImages = [
-  { src: '/WhatsApp%20Image%202026-10-28%20at%2012.36.55%20AM.jpeg', alt: 'Scrap metal lot ready for industrial recovery' },
-  { src: '/WhatsApp%20Image%202026-10-28%20at%2012.36.55%20AM%20(1).jpeg', alt: 'Ferrous scrap pile at a processing site' },
-  { src: '/WhatsApp%20Image%202026-10-28%20at%2012.36.56%20AM%20(1).jpeg', alt: 'Machinery scrap and industrial recoverables' },
-  { src: '/WhatsApp%20Image%202026-10-28%20at%2012.36.56%20AM%20(2).jpeg', alt: 'Scrap handling and lifting equipment' },
-  { src: '/WhatsApp%20Image%202026-10-28%20at%2012.36.56%20AM%20(3).jpeg', alt: 'Segregated scrap material at a yard' },
+  { src: '/assets/scrap_hero_1.webp', alt: 'Scrap metal lot ready for industrial recovery' },
+  { src: '/assets/scrap_hero_2.webp', alt: 'Ferrous scrap pile at a processing site' },
+  { src: '/assets/scrap_hero_3.webp', alt: 'Machinery scrap and industrial recoverables' },
+  { src: '/assets/scrap_hero_4.webp', alt: 'Scrap handling and lifting equipment' },
+  { src: '/assets/scrap_hero_5.webp', alt: 'Segregated scrap material at a yard' },
 ];
 
 const heroSteps = [

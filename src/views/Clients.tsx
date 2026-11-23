@@ -1,9 +1,10 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-const clientsHero = '/assets/clients.jpg';
+const clientsHero = '/assets/clients.webp';
 import { useModal } from '../context/ModalContext';
-const pebImg = '/assets/peb_construction.jpg';
+import { imgDims } from '../lib/imageDims';
+const pebImg = '/assets/peb_construction.webp';
 
 export default function Clients() {
   const { setIsQuoteOpen } = useModal();
@@ -39,7 +40,7 @@ export default function Clients() {
               </div>
             </div>
             <div className="lg:col-span-5 space-y-6">
-              <img src={pebImg} alt="PEB Construction" className="w-full aspect-[4/3] object-cover" />
+              <img src={pebImg} alt="PEB Construction" {...imgDims(pebImg)} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover" />
               <div className="p-6 bg-[#F3F0E9] border border-[#D5D0C7] space-y-4">
                 <h4 className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45]">Cooperation Guidelines</h4>
                 <ul className="space-y-3 text-[13px] font-body text-[#6B6560]">

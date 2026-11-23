@@ -1,7 +1,7 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-const quoteHero = '/assets/quote.jpg';
+const quoteHero = '/assets/quote.webp';
 import { useState } from 'react';
 import Link from 'next/link';
 import { CheckCircle2 } from 'lucide-react';
@@ -57,6 +57,43 @@ const SCAFFOLDING_REQUIREMENT_TYPES = ['Rental', 'Purchase', 'Manufacturing', 'E
 const SCAFFOLDING_SYSTEMS = ['Cuplock', 'H-Frame', 'Tube & Coupler', 'Props', 'Jacks', 'Platforms', 'Accessories', 'Other / Not Sure'];
 const BOQ_ACCEPTED = '.pdf,.dwg,.doc,.docx,.xls,.xlsx';
 const BOQ_MAX_BYTES = 20 * 1024 * 1024;
+
+const FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What does IRONEX Steel & Infra LLP do?',
+    a: 'IRONEX is an integrated industrial company with 21+ years of operating experience across scrap procurement and processing, scaffolding and formwork systems, steel and construction-material supply, structural fabrication and civil works, plus international scrap imports and scaffolding exports.',
+  },
+  {
+    q: 'How do I submit an enquiry?',
+    a: 'Fill in the business enquiry form on this page with your company details, requirement and location, or contact us directly on WhatsApp at +91 9321318080. Our team reviews the information and responds with the appropriate technical and commercial evaluation.',
+  },
+  {
+    q: 'What information should I include in my enquiry?',
+    a: 'Include your company name, contact person, email, phone, the material category or product, approximate quantity, project location and a short description of the requirement. For scaffolding enquiries, also include requirement type (rental, purchase, manufacturing, erection or international supply), the system (Cuplock, H-Frame, Tube & Coupler, props, jacks) and the required date. BOQ or drawing files in PDF, DWG, DOC or XLS format up to 20 MB can be attached optionally.',
+  },
+  {
+    q: 'Do you handle international scrap imports and scaffolding exports?',
+    a: 'Yes. Overseas scrap supplier offers can be submitted through our international scrap imports division, and scaffolding export enquiries are handled through our scaffolding exports division, including manufacturing, quality inspection and dispatch coordination for international orders.',
+  },
+  {
+    q: 'Where is IRONEX based?',
+    a: 'IRONEX is based in Navi Mumbai — office at Shop No. 08, Sonu Apartment, Kamatha Road, Uran 400702, with a warehouse at Choudhary Market Uttarshiv, Mumbra - Panvel Road, Thane 400612 — serving industrial Maharashtra, including Uran, Nhava Sheva, JNPT, Panvel, Raigad, Mumbai, Thane and Bhiwandi. Other locations can be evaluated according to requirement, quantity and commercial viability.',
+  },
+  {
+    q: 'How can I contact IRONEX?',
+    a: 'Phone: +91 9321318080. Email: sobanbusiness80@gmail.com. You can also message us on WhatsApp from this page for a business enquiry.',
+  },
+];
+
+const FAQ_JSONLD = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQS.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
 
 export default function Quote() {
   const [formData, setFormData] = useState({
@@ -363,6 +400,33 @@ export default function Quote() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ — visible answers + FAQPage structured data */}
+      <section className="py-24 bg-[#F3F0E9] border-t border-[#D5D0C7]" id="faq">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(FAQ_JSONLD).replace(/</g, '\\u003c'),
+          }}
+        />
+        <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
+          <div className="mb-14 max-w-3xl">
+            <span className="eyebrow block mb-6">Frequently Asked Questions</span>
+            <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Before You Send<br />The Enquiry.</h2>
+            <div className="w-10 h-px bg-[#C66B45] my-6" />
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-px bg-[#D5D0C7]">
+            {FAQS.map((item, i) => (
+              <Reveal key={item.q} delay={i * 0.05}>
+                <div className="bg-[#F3F0E9] h-full p-8">
+                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] mb-3">{item.q}</h3>
+                  <p className="text-[13px] text-[#6B6560] font-body leading-relaxed">{item.a}</p>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

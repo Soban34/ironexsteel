@@ -1,14 +1,15 @@
 'use client';
 
 import HeroBackground from '../components/HeroBackground';
-const industriesHero = '/assets/industries.jpg';
+const industriesHero = '/assets/industries.webp';
 import { Building2, Layers, Workflow, Anchor, TrendingUp, Zap, Truck, Cpu, ArrowRight } from 'lucide-react';
 import { useModal } from '../context/ModalContext';
-const factoryImg = '/assets/about_factory.jpg';
-const projectImg = '/assets/industrial_project.jpg';
-const pebImg = '/assets/peb_construction.jpg';
-const heroImg = '/assets/industrial_hero.jpg';
-const demolitionImg = '/assets/demolition.jpg';
+import { imgDims } from '../lib/imageDims';
+const factoryImg = '/assets/about_factory.webp';
+const projectImg = '/assets/industrial_project.webp';
+const pebImg = '/assets/peb_construction.webp';
+const heroImg = '/assets/industrial_hero.webp';
+const demolitionImg = '/assets/demolition.webp';
 
 export default function Industries() {
   const { setIsQuoteOpen } = useModal();
@@ -50,7 +51,7 @@ export default function Industries() {
               return (
                 <div key={idx} className="bg-[#F3F0E9] group hover:bg-[#07101A] transition-all duration-500 flex flex-col">
                   <div className="h-48 overflow-hidden relative">
-                    <img src={ind.image} alt={ind.name} className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
+                    <img src={ind.image} alt={ind.name} {...imgDims(ind.image)} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <div className="absolute inset-0 bg-[#07101A]/30 group-hover:bg-[#07101A]/60 transition-all duration-500" />
                     <div className="absolute bottom-4 left-4 bg-[#C66B45] text-white p-2.5">
                       <Icon size={18} />

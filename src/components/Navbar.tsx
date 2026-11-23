@@ -69,6 +69,8 @@ export default function Navbar() {
               <img
                 src="/ironex-logo.png"
                 alt="IRONEX"
+                width={2126}
+                height={740}
                 className="h-9 w-auto opacity-90 group-hover:opacity-100 transition-opacity duration-300"
                 style={{ filter: 'brightness(1.6) contrast(1.1)', mixBlendMode: 'screen' }}
               />

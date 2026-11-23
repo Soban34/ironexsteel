@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
+import { imgDims } from '../lib/imageDims';
 
 export type SlideshowImage = {
   src: string;
@@ -77,6 +78,7 @@ export default function Slideshow({
             <img
               src={image.src}
               alt={image.alt}
+              {...imgDims(image.src)}
               loading={i === 0 ? 'eager' : 'lazy'}
               decoding="async"
               className="h-full w-full object-cover"

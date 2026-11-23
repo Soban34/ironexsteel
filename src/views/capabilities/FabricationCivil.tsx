@@ -3,13 +3,14 @@
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { WHATSAPP_CONTACTS, WHATSAPP_MESSAGES } from '../../config/contact';
-const factoryImg = '/assets/about_factory.jpg';
-const pebImg = '/assets/peb_construction.jpg';
+const factoryImg = '/assets/about_factory.webp';
+const pebImg = '/assets/peb_construction.webp';
 import HeroBackground from '../../components/HeroBackground';
-const fab1 = '/assets/fab_01.jpg';
-const fab2 = '/assets/fab_02.jpg';
-const fab3 = '/assets/fab_03.jpg';
-const fab4 = '/assets/fab_04.jpg';
+import { imgDims } from '../../lib/imageDims';
+const fab1 = '/assets/fab_01.webp';
+const fab2 = '/assets/fab_02.webp';
+const fab3 = '/assets/fab_03.webp';
+const fab4 = '/assets/fab_04.webp';
 
 const heroImages = [
   { src: fab1, alt: 'Welder at work in a modern facility' },
@@ -49,7 +50,7 @@ export default function FabricationCivil() {
                   <div key={item} className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] shrink-0" /><span className="text-[13px] text-[#6B6560] font-semibold">{item}</span></div>
                 ))}
               </div>
-              <img src={factoryImg} alt="Fabrication" className="w-full aspect-video object-cover mt-4" />
+              <img src={factoryImg} alt="Fabrication" {...imgDims(factoryImg)} loading="lazy" decoding="async" className="w-full aspect-video object-cover mt-4" />
             </div>
             <div className="space-y-6">
               <span className="eyebrow block mb-4">Civil Works & Execution</span>
@@ -61,7 +62,7 @@ export default function FabricationCivil() {
                   <div key={item} className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] shrink-0" /><span className="text-[13px] text-[#6B6560] font-semibold">{item}</span></div>
                 ))}
               </div>
-              <img src={pebImg} alt="Civil works" className="w-full aspect-video object-cover mt-4" />
+              <img src={pebImg} alt="Civil works" {...imgDims(pebImg)} loading="lazy" decoding="async" className="w-full aspect-video object-cover mt-4" />
             </div>
           </div>
           <div className="mt-12 bg-[#07101A] p-8 flex flex-col sm:flex-row gap-6 items-center justify-between">

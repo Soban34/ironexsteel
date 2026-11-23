@@ -2,18 +2,19 @@
 
 import { useEffect, useRef, useState } from 'react';
 import HeroBackground from '../../components/HeroBackground';
-const scaffoldingImg = '/assets/scaffolding_01.jpg';
-const scaffoldingImg2 = '/assets/scaffolding_02.jpg';
-const scaffoldingImg3 = '/assets/scaffolding_03.jpg';
-const scaffoldingImg4 = '/assets/scaffolding_04.jpg';
-const plantImg = '/assets/industrial_project.jpg';
-const warehouseImg = '/assets/pexels_warehouse.jpg';
-const constructionImg = '/assets/peb_construction.jpg';
-const infraImg = '/assets/pexels_steel_structure.jpg';
-const commercialImg = '/assets/home_02.jpg';
-const maintenanceImg = '/assets/pexels_welding.jpg';
+const scaffoldingImg = '/assets/scaffolding_01.webp';
+const scaffoldingImg2 = '/assets/scaffolding_02.webp';
+const scaffoldingImg3 = '/assets/scaffolding_03.webp';
+const scaffoldingImg4 = '/assets/scaffolding_04.webp';
+const plantImg = '/assets/industrial_project.webp';
+const warehouseImg = '/assets/pexels_warehouse.webp';
+const constructionImg = '/assets/peb_construction.webp';
+const infraImg = '/assets/pexels_steel_structure.webp';
+const commercialImg = '/assets/home_02.webp';
+const maintenanceImg = '/assets/pexels_welding.webp';
 import Link from 'next/link';
 import Reveal from '../../components/Reveal';
+import { imgDims } from '../../lib/imageDims';
 import { useModal } from '../../context/ModalContext';
 import { openWhatsApp } from '../../lib/whatsapp';
 import { WHATSAPP_CONTACTS, WHATSAPP_MESSAGES } from '../../config/contact';
@@ -240,7 +241,7 @@ export default function ScaffoldingFormwork() {
               <Reveal key={c.name} delay={i * 0.06}>
                 <div className="bg-[#F3F0E9] h-full group hover:bg-[#07101A] transition-all duration-500">
                   <div className="h-44 overflow-hidden">
-                    <img src={c.img} alt={c.name} className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
+                    <img src={c.img} alt={c.name} {...imgDims(c.img)} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                   </div>
                   <div className="p-8">
                     <div className="flex items-baseline gap-3 mb-3">
@@ -409,7 +410,7 @@ export default function ScaffoldingFormwork() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[#D5D0C7]">
             {whereWorks.map((item) => (
               <div key={item.name} className="relative bg-[#F3F0E9] overflow-hidden group min-h-[180px] flex flex-col justify-end">
-                <img src={item.img} alt={item.name} className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <img src={item.img} alt={item.name} {...imgDims(item.img)} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <div className="absolute inset-0 bg-[#07101A]/0 group-hover:bg-[#07101A]/70 transition-colors duration-500" />
                 <div className="relative p-6">
                   <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500">{item.name}</span>

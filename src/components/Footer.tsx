@@ -14,6 +14,10 @@ export default function Footer() {
               <img
                 src="/ironex-logo.png"
                 alt="IRONEX"
+                width={2126}
+                height={740}
+                loading="lazy"
+                decoding="async"
                 className="h-9 w-auto opacity-90"
                 style={{ filter: 'brightness(1.6) contrast(1.1)', mixBlendMode: 'screen' }}
               />

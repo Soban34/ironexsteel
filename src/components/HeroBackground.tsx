@@ -1,4 +1,5 @@
 import Slideshow from './Slideshow';
+import { imgDims } from '../lib/imageDims';
 
 export type HeroImage = {
   src: string;
@@ -24,7 +25,8 @@ export default function HeroBackground({
       {single ? (
         <img
           src={images[0].src}
-          alt=""
+          alt={images[0].alt}
+          {...imgDims(images[0].src)}
           className="absolute inset-0 h-full w-full object-cover"
         />
       ) : (

@@ -10,17 +10,18 @@ gsap.registerPlugin(ScrollTrigger);
 import { useModal } from '../context/ModalContext';
 import Reveal from '../components/Reveal';
 import OperatingMap from '../components/OperatingMap';
+import { imgDims } from '../lib/imageDims';
 
 
-const heroImg = '/assets/industrial_hero.jpg';
-const factoryImg = '/assets/about_factory.jpg';
-const scaffoldingImg = '/assets/scaffolding.jpg';
-const demolitionImg = '/assets/demolition.jpg';
+const heroImg = '/assets/industrial_hero.webp';
+const factoryImg = '/assets/about_factory.webp';
+const scaffoldingImg = '/assets/scaffolding.webp';
+const demolitionImg = '/assets/demolition.webp';
 import HeroBackground from '../components/HeroBackground';
-const homeRecovery = '/assets/home_recovery_1.jpg';
-const homeAccess = '/assets/home_access_1.jpg';
-const homeSupply = '/assets/home_supply_1.jpg';
-const homeCorporate = '/assets/home_corporate_1.jpg';
+const homeRecovery = '/assets/home_recovery_1.webp';
+const homeAccess = '/assets/home_access_1.webp';
+const homeSupply = '/assets/home_supply_1.webp';
+const homeCorporate = '/assets/home_corporate_1.webp';
 
 const heroImages = [
   { src: homeRecovery, alt: 'Demolition excavator clearing a structure for material recovery' },
@@ -183,7 +184,7 @@ export default function Home() {
               <Reveal key={idx} delay={idx * 0.1} className="biz-card md:flex-1">
                 <Link href={biz.path} className="group block h-full bg-[#07101A] p-6 sm:p-8 lg:p-10 text-left transition-all duration-500 relative overflow-hidden min-h-[320px] sm:min-h-[420px] flex flex-col">
                   <div className="absolute inset-0">
-                    <img src={biz.img} alt="" className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]" />
+                    <img src={biz.img} alt={biz.title} {...imgDims(biz.img)} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#07101A]/55 via-[#07101A]/22 to-[#07101A]/8 group-hover:from-[#07101A]/65 group-hover:via-[#07101A]/28 group-hover:to-[#07101A]/10 transition-all duration-500" />
                   </div>
                   <div className="relative z-10 flex flex-col h-full justify-center">
@@ -265,7 +266,7 @@ export default function Home() {
           <div className="animate-marquee flex gap-14 items-center py-4">
             {[...logos, ...logos].map((client, idx) => (
               <div key={idx} className="flex flex-col items-center gap-2 px-2 select-none whitespace-nowrap">
-                <img src={client.img} alt={client.name} className={`${client.cls} w-auto object-contain transition-transform duration-300 ease-out hover:scale-125`} />
+                <img src={client.img} alt={client.name} {...imgDims(client.img)} loading="lazy" decoding="async" className={`${client.cls} w-auto object-contain transition-transform duration-300 ease-out hover:scale-125`} />
               </div>
             ))}
           </div>
@@ -275,7 +276,7 @@ export default function Home() {
       {/* 02 — THE PROBLEM WE EXIST TO REDUCE */}
       <section className="relative bg-[#07101A] overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img ref={waitingImgRef} src={factoryImg} alt="" className="w-full h-full object-cover opacity-25 origin-center" />
+          <img ref={waitingImgRef} src={factoryImg} alt="IRONEX industrial facility" {...imgDims(factoryImg)} loading="lazy" decoding="async" className="w-full h-full object-cover opacity-25 origin-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#07101A]/95 via-[#07101A]/85 to-[#07101A]/60" />
         </div>
 
