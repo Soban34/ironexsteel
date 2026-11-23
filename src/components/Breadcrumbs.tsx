@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-const BASE_URL = 'https://ironex-steel.vercel.app';
+const BASE_URL = 'https://ironexsteel.com';
 
 export interface Crumb {
   label: string;

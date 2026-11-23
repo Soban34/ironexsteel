@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const BASE_URL = 'https://ironex-steel.vercel.app';
+const BASE_URL = 'https://ironexsteel.com';
 
 const routes: Array<{ path: string; priority: number; changeFrequency: 'daily' | 'weekly' | 'monthly' }> = [
   { path: '/', priority: 1.0, changeFrequency: 'weekly' },

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const BASE_URL = 'https://ironex-steel.vercel.app';
+const BASE_URL = 'https://ironexsteel.com';
 
 export default function robots(): MetadataRoute.Robots {
   return {

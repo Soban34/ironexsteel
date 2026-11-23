@@ -5,7 +5,7 @@ import Providers from './providers';
 import '../index.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ironex-steel.vercel.app'),
+  metadataBase: new URL('https://ironexsteel.com'),
   title: {
     default: 'IRONEX Steel & Infra LLP | Industrial Procurement & Infrastructure',
     template: '%s | IRONEX Steel & Infra LLP',
