@@ -11,7 +11,7 @@ export default function GlobalCTA() {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-7 md:gap-10">
           <div className="md:w-[62%]">
             <Reveal>
-              <span className="flex items-center gap-3 text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-[#F4F1EA]/45">
+              <span className="flex items-center gap-3 text-[12px] sm:text-[12px] uppercase tracking-[0.25em] text-[#F4F1EA]/75">
                 <span className="w-8 h-px bg-[#F4F1EA]/30 shrink-0" />
                 The Next Movement Starts Here
               </span>
@@ -27,7 +27,7 @@ export default function GlobalCTA() {
             <Reveal delay={0.1} className="w-full md:w-auto">
               <button
                 onClick={() => setIsQuoteOpen(true)}
-                className="group w-full sm:w-[250px] h-[48px] flex items-center justify-between gap-2 px-4 bg-[#C66B45] text-[#07101A] font-bold text-[10.5px] uppercase tracking-[0.1em] hover:bg-[#D47B55] transition-colors duration-300"
+                className="group w-full sm:w-[250px] h-[48px] flex items-center justify-between gap-2 px-4 bg-[#C66B45] text-[#07101A] font-bold text-[12px] uppercase tracking-[0.1em] hover:bg-[#D47B55] transition-colors duration-300"
               >
                 <span>Discuss Your Requirement</span>
                 <ArrowUpRight

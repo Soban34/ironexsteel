@@ -157,13 +157,13 @@ export default function ScaffoldingFormwork() {
           <span className="eyebrow block mb-6">IRONEX Scaffolding &amp; Formwork</span>
           <h1 className="heading-editorial text-[#F4F1EA] max-w-4xl">Support That Doesn&rsquo;t<br />Slow the Build.</h1>
           <div className="mt-8 max-w-2xl space-y-4">
-            <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">IRONEX Scaffolding &amp; Formwork supports construction, infrastructure and industrial projects through scaffolding systems, supply, rental and project-based site support.</p>
-            <p className="text-sm text-[#F4F1EA]/45 font-body leading-relaxed">From selecting the right system to coordinating quantities, delivery and on-site requirements, we help keep scaffolding requirements aligned with your project schedule.</p>
+            <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">IRONEX Scaffolding &amp; Formwork supports construction, infrastructure and industrial projects through scaffolding systems, supply, rental and project-based site support.</p>
+            <p className="text-sm text-[#F4F1EA]/75 font-body leading-relaxed">From selecting the right system to coordinating quantities, delivery and on-site requirements, we help keep scaffolding requirements aligned with your project schedule.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
-            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors">Discuss Your Requirement</button>
-            <a href="#systems" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore Systems</a>
-            <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCAFFOLDING, WHATSAPP_MESSAGES.SCAFFOLDING_DEFAULT)} className="border border-[#25D366] text-[#25D366] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#25D366] hover:text-white transition-all">WhatsApp</button>
+            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors">Discuss Your Requirement</button>
+            <a href="#systems" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore Systems</a>
+            <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCAFFOLDING, WHATSAPP_MESSAGES.SCAFFOLDING_DEFAULT)} className="border border-[#25D366] text-[#25D366] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#25D366] hover:text-white transition-all">WhatsApp</button>
           </div>
         </div>
       </section>
@@ -176,16 +176,16 @@ export default function ScaffoldingFormwork() {
               <span className="eyebrow block mb-4">The Scaffolding Problem</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Sites Do Not Work<br />In Tonnes.<br />They Work In<br />Complete Systems.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
                 <p>A project may receive most of its scaffolding requirement and still be unable to erect properly because of missing ledgers, short verticals, insufficient jacks, incorrect couplers, missing accessories or poor component planning.</p>
                 <p>The result is operational rather than theoretical:</p>
               </div>
               <div className="border-l border-[#C66B45] pl-5 pt-2">
                 <p className="text-sm text-[#101820] font-body font-semibold leading-relaxed">One missing component can hold up the entire working system.</p>
-                <p className="text-[13px] text-[#6B6560] font-body mt-2">That is the operational problem we focus on.</p>
+                <p className="text-[14px] text-[#4F4A45] font-body mt-2">That is the operational problem we focus on.</p>
               </div>
               <div className="border-l border-[#D5D0C7] pl-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#6B6560] block mb-2">Core Business Problem</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#4F4A45] block mb-2">Core Business Problem</span>
                 <p className="text-base font-extrabold text-[#101820] uppercase tracking-[0.1em]">Lost Site Productivity</p>
               </div>
             </div>
@@ -193,8 +193,8 @@ export default function ScaffoldingFormwork() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D5D0C7]">
                 {['Labour waits', 'Working fronts remain inaccessible', 'Erection slows', 'Project sequencing slips', 'Rental continues', 'Productivity falls'].map((item, i) => (
                   <div key={item} className="bg-[#F3F0E9] p-5 flex items-start gap-3">
-                    <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[13px] text-[#6B6560] font-body">{item}</span>
+                    <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="text-[14px] text-[#4F4A45] font-body">{item}</span>
                   </div>
                 ))}
               </div>
@@ -210,20 +210,20 @@ export default function ScaffoldingFormwork() {
             <span className="eyebrow block mb-6">What We Do</span>
             <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">From Product Supply<br />To Project-Site Support.</h2>
             <div className="w-10 h-px bg-[#C66B45] my-6" />
-            <p className="text-sm text-[#6B6560] font-body leading-relaxed">From product supply to project-site support, IRONEX helps customers plan and fulfil scaffolding and formwork requirements with attention to system selection, quantity, delivery and project timelines.</p>
+            <p className="text-sm text-[#4F4A45] font-body leading-relaxed">From product supply to project-site support, IRONEX helps customers plan and fulfil scaffolding and formwork requirements with attention to system selection, quantity, delivery and project timelines.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[#D5D0C7]">
             {services.map((s, i) => (
               <Reveal key={s.title} delay={i * 0.05}>
                 <div className="bg-[#F3F0E9] h-full p-8 group hover:bg-[#07101A] transition-all duration-500">
                   <span className="editorial-num">{String(i + 1).padStart(2, '0')}</span>
-                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mt-4 mb-4 transition-colors duration-500">{s.title}</h3>
-                  <p className="text-[13px] text-[#6B6560] group-hover:text-[#F4F1EA]/50 font-body leading-relaxed transition-colors duration-500">{s.desc}</p>
+                  <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mt-4 mb-4 transition-colors duration-500">{s.title}</h3>
+                  <p className="text-[14px] text-[#4F4A45] group-hover:text-[#F4F1EA]/75 font-body leading-relaxed transition-colors duration-500">{s.desc}</p>
                 </div>
               </Reveal>
             ))}
           </div>
-          <p className="text-[13px] text-[#6B6560] font-body leading-relaxed mt-8 max-w-3xl">Manufacturing and erection support are retained as direct claims only where confirmed for the specific project scope. Contact our team to confirm capability against your requirement.</p>
+          <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed mt-8 max-w-3xl">Manufacturing and erection support are retained as direct claims only where confirmed for the specific project scope. Contact our team to confirm capability against your requirement.</p>
         </div>
       </section>
 
@@ -234,7 +234,7 @@ export default function ScaffoldingFormwork() {
             <span className="eyebrow block mb-6">Scaffolding Systems</span>
             <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Systems Built Around<br />the Application.</h2>
             <div className="w-10 h-px bg-[#C66B45] my-6" />
-            <p className="text-sm text-[#6B6560] font-body leading-relaxed">From building construction to industrial projects, our systems support safe, reliable and efficient solutions for a wide range of applications.</p>
+            <p className="text-sm text-[#4F4A45] font-body leading-relaxed">From building construction to industrial projects, our systems support safe, reliable and efficient solutions for a wide range of applications.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#D5D0C7]">
             {systemCategories.map((c, i) => (
@@ -246,14 +246,14 @@ export default function ScaffoldingFormwork() {
                   <div className="p-8">
                     <div className="flex items-baseline gap-3 mb-3">
                       <span className="editorial-num">{String(i + 1).padStart(2, '0')}</span>
-                      <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500">{c.name}</h3>
+                      <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500">{c.name}</h3>
                     </div>
-                    <p className="text-[13px] text-[#6B6560] group-hover:text-[#F4F1EA]/50 font-body leading-relaxed transition-colors duration-500">{c.desc}</p>
+                    <p className="text-[14px] text-[#4F4A45] group-hover:text-[#F4F1EA]/75 font-body leading-relaxed transition-colors duration-500">{c.desc}</p>
                     <ul className="mt-4 space-y-1.5">
                       {c.features.map((f) => (
                         <li key={f} className="flex items-start gap-2">
                           <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-1.5 shrink-0" />
-                          <span className="text-[12px] text-[#6B6560] group-hover:text-[#F4F1EA]/45 font-body leading-relaxed transition-colors duration-500">{f}</span>
+                          <span className="text-[12px] text-[#4F4A45] group-hover:text-[#F4F1EA]/75 font-body leading-relaxed transition-colors duration-500">{f}</span>
                         </li>
                       ))}
                     </ul>
@@ -268,19 +268,19 @@ export default function ScaffoldingFormwork() {
               <div key={a.name} className="bg-[#F3F0E9] p-8">
                 <div className="flex items-baseline gap-3 mb-3">
                   <span className="editorial-num">{String(systemCategories.length + i + 1).padStart(2, '0')}</span>
-                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820]">{a.name}</h3>
+                  <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820]">{a.name}</h3>
                 </div>
-                <p className="text-[13px] text-[#6B6560] font-body leading-relaxed">{a.desc}</p>
+                <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed">{a.desc}</p>
               </div>
             ))}
           </div>
 
           <div className="mt-12 border-l border-[#C66B45] pl-5 max-w-3xl">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-2">Technical Specifications</span>
+            <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-2">Technical Specifications</span>
             <h3 className="text-base font-extrabold text-[#101820] mb-2">Specified for Your Project Requirements</h3>
-            <p className="text-[13px] text-[#6B6560] font-body leading-relaxed">Product specifications can be reviewed according to system type, dimensions, material, finish and intended application.</p>
-            <p className="text-[13px] text-[#6B6560] font-body leading-relaxed mt-2">For project-specific requirements, contact our team with your BOQ or technical drawings.</p>
-            <button onClick={() => setIsQuoteOpen(true)} className="mt-4 text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] hover:tracking-[0.2em] transition-all">Request Specifications &rarr;</button>
+            <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed">Product specifications can be reviewed according to system type, dimensions, material, finish and intended application.</p>
+            <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed mt-2">For project-specific requirements, contact our team with your BOQ or technical drawings.</p>
+            <button onClick={() => setIsQuoteOpen(true)} className="mt-4 text-[12px] font-bold uppercase tracking-[0.15em] text-(color:--label) hover:tracking-[0.2em] transition-all">Request Specifications &rarr;</button>
           </div>
         </div>
       </section>
@@ -293,16 +293,16 @@ export default function ScaffoldingFormwork() {
               <span className="eyebrow block mb-4">Component Range</span>
               <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">A Scaffolding System Is Only As Useful As Its Missing Component.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">IRONEX deals in:</p>
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">IRONEX deals in:</p>
               <div className="border-l border-[#C66B45] pl-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-3">Operating Scale</span>
-                <p className="text-sm text-[#F4F1EA]/70 font-body leading-relaxed">~1,000 MT owned inventory*<br />~400+ MT deployed / on rent*</p>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-3">Operating Scale</span>
+                <p className="text-sm text-[#F4F1EA]/90 font-body leading-relaxed">~1,000 MT owned inventory*<br />~400+ MT deployed / on rent*</p>
               </div>
               <div className="space-y-3 pt-2">
                 {accessoryDescriptions.map((a) => (
                   <div key={a.name} className="border-l border-[#F4F1EA]/15 pl-4">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#F4F1EA]/70 block mb-1">{a.name}</span>
-                    <p className="text-[12px] text-[#F4F1EA]/45 font-body leading-relaxed">{a.desc}</p>
+                    <span className="text-[12px] font-bold uppercase tracking-[0.15em] text-[#F4F1EA]/90 block mb-1">{a.name}</span>
+                    <p className="text-[12px] text-[#F4F1EA]/75 font-body leading-relaxed">{a.desc}</p>
                   </div>
                 ))}
               </div>
@@ -311,14 +311,14 @@ export default function ScaffoldingFormwork() {
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-px bg-[#F4F1EA]/10">
                 {components.slice(0, 15).map((item, i) => (
                   <div key={item} className="bg-[#07101A] p-4 flex items-start gap-3">
-                    <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[13px] text-[#F4F1EA]/60 font-body">{item}</span>
+                    <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="text-[14px] text-[#F4F1EA]/85 font-body">{item}</span>
                   </div>
                 ))}
                 <div className="bg-[#07101A] hidden sm:block" aria-hidden />
                 <div className="bg-[#07101A] p-4 flex items-start gap-3">
-                  <span className="text-[11px] font-extrabold text-[#C66B45]">{String(components.length).padStart(2, '0')}</span>
-                  <span className="text-[13px] text-[#F4F1EA]/60 font-body">{components[components.length - 1]}</span>
+                  <span className="text-[12px] font-extrabold text-(color:--label)">{String(components.length).padStart(2, '0')}</span>
+                  <span className="text-[14px] text-[#F4F1EA]/85 font-body">{components[components.length - 1]}</span>
                 </div>
                 <div className="bg-[#07101A] hidden sm:block" aria-hidden />
               </div>
@@ -337,23 +337,23 @@ export default function ScaffoldingFormwork() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#D5D0C7]">
             <div className="bg-[#F3F0E9] p-8">
-              <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#C66B45] mb-5">Rental Makes Sense When</h3>
+              <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-(color:--label) mb-5">Rental Makes Sense When</h3>
               <div className="space-y-3">
                 {['Usage is temporary', 'Project quantities vary', 'Capital is better deployed elsewhere', 'Storage after completion becomes a burden'].map((item) => (
-                  <div key={item} className="flex items-start gap-3"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-3"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                 ))}
               </div>
             </div>
             <div className="bg-[#F3F0E9] p-8">
-              <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#C66B45] mb-5">Purchase Makes Sense When</h3>
+              <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-(color:--label) mb-5">Purchase Makes Sense When</h3>
               <div className="space-y-3">
                 {['Usage is continuous', 'Projects repeat frequently', 'Storage exists', 'Long-term utilisation supports ownership'].map((item) => (
-                  <div key={item} className="flex items-start gap-3"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-3"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                 ))}
               </div>
             </div>
           </div>
-          <p className="text-sm text-[#6B6560] font-body leading-relaxed mt-8 max-w-3xl">IRONEX provides both models. The commercially sensible choice depends on utilisation, duration and site requirement.</p>
+          <p className="text-sm text-[#4F4A45] font-body leading-relaxed mt-8 max-w-3xl">IRONEX provides both models. The commercially sensible choice depends on utilisation, duration and site requirement.</p>
         </div>
       </section>
 
@@ -364,7 +364,7 @@ export default function ScaffoldingFormwork() {
             <span className="eyebrow block mb-6">Planning For A Safer, More Efficient Site</span>
             <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Planned Around the Site,<br />Not Just the BOQ.</h2>
             <div className="w-10 h-px bg-[#C66B45] my-6" />
-            <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+            <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
               <p>Every project has different access requirements, structural conditions, quantities, durations and delivery schedules.</p>
               <p>We review the project scope and available BOQ or drawings to understand the requirement and identify a suitable scaffolding or formwork solution.</p>
             </div>
@@ -380,8 +380,8 @@ export default function ScaffoldingFormwork() {
                   return (
                     <div key={s.name} className="flex flex-col items-center gap-4 w-[calc(100%/7)]">
                       <span className={`w-2.5 h-2.5 rotate-45 transition-colors duration-300 ${passed ? 'bg-[#C66B45]' : 'bg-[#D5D0C7]'}`} />
-                      <span className={`text-[11px] font-extrabold transition-colors duration-300 ${passed ? 'text-[#C66B45]' : 'text-[#6B6560]/50'}`}>{String(i + 1).padStart(2, '0')}</span>
-                      <span className={`text-[11px] font-bold uppercase tracking-[0.12em] text-center leading-tight transition-colors duration-300 ${passed ? 'text-[#101820]' : 'text-[#6B6560]/50'}`}>{s.name}</span>
+                      <span className={`text-[12px] font-extrabold transition-colors duration-300 ${passed ? 'text-(color:--label)' : 'text-[#4F4A45]'}`}>{String(i + 1).padStart(2, '0')}</span>
+                      <span className={`text-[12px] font-bold uppercase tracking-[0.12em] text-center leading-tight transition-colors duration-300 ${passed ? 'text-[#101820]' : 'text-[#4F4A45]'}`}>{s.name}</span>
                     </div>
                   );
                 })}
@@ -389,11 +389,11 @@ export default function ScaffoldingFormwork() {
             </div>
           </div>
           <div className="mt-8 border-l border-[#C66B45] pl-5 max-w-xl">
-            <p className="text-[13px] text-[#6B6560] font-body leading-relaxed">{movementSteps[Math.min(movementSteps.length - 1, Math.floor(movementProgress * (movementSteps.length - 1) + 0.001))]?.desc}</p>
+            <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed">{movementSteps[Math.min(movementSteps.length - 1, Math.floor(movementProgress * (movementSteps.length - 1) + 0.001))]?.desc}</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
-            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Discuss Your Project</button>
-            <Link href="/quote#enquiry" className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
+            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors text-center">Discuss Your Project</button>
+            <Link href="/quote#enquiry" className="border border-[#101820]/20 text-[#101820] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
           </div>
         </div>
       </section>
@@ -405,7 +405,7 @@ export default function ScaffoldingFormwork() {
             <span className="eyebrow block mb-6">Built for a Wide Range of Projects</span>
             <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Project Applications.</h2>
             <div className="w-10 h-px bg-[#C66B45] my-6" />
-            <p className="text-sm text-[#6B6560] font-body leading-relaxed">From high-rise buildings to industrial facilities, IRONEX supports scaffolding and formwork requirements across a range of construction and maintenance applications.</p>
+            <p className="text-sm text-[#4F4A45] font-body leading-relaxed">From high-rise buildings to industrial facilities, IRONEX supports scaffolding and formwork requirements across a range of construction and maintenance applications.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[#D5D0C7]">
             {whereWorks.map((item) => (
@@ -413,13 +413,13 @@ export default function ScaffoldingFormwork() {
                 <img src={item.img} alt={item.name} {...imgDims(item.img)} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <div className="absolute inset-0 bg-[#07101A]/0 group-hover:bg-[#07101A]/70 transition-colors duration-500" />
                 <div className="relative p-6">
-                  <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500">{item.name}</span>
-                  <p className="text-[12px] text-[#6B6560] group-hover:text-[#F4F1EA]/55 font-body leading-relaxed mt-2 opacity-100 group-hover:opacity-100 transition-colors duration-500">{item.desc}</p>
+                  <span className="text-[12px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500">{item.name}</span>
+                  <p className="text-[12px] text-[#4F4A45] group-hover:text-[#F4F1EA]/85 font-body leading-relaxed mt-2 opacity-100 group-hover:opacity-100 transition-colors duration-500">{item.desc}</p>
                 </div>
               </div>
             ))}
           </div>
-          <p className="text-sm text-[#6B6560] font-body leading-relaxed mt-8 max-w-3xl">For recurring or larger requirements, project-specific rental and supply arrangements can be evaluated.</p>
+          <p className="text-sm text-[#4F4A45] font-body leading-relaxed mt-8 max-w-3xl">For recurring or larger requirements, project-specific rental and supply arrangements can be evaluated.</p>
         </div>
       </section>
 
@@ -431,20 +431,20 @@ export default function ScaffoldingFormwork() {
               <span className="eyebrow block mb-4">Scaffolding Enquiry</span>
               <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">Send Your Enquiry.<br />Share Your BOQ For A More Accurate Scaffolding Quote.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">Provide the key details about your project so our team can review your requirements and respond with the appropriate scaffolding solution, availability and commercial information.</p>
-              <p className="text-sm text-[#F4F1EA]/45 font-body leading-relaxed">For an accurate quotation, please include:</p>
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">Provide the key details about your project so our team can review your requirements and respond with the appropriate scaffolding solution, availability and commercial information.</p>
+              <p className="text-sm text-[#F4F1EA]/75 font-body leading-relaxed">For an accurate quotation, please include:</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                 {['Project location', 'System required', 'Quantity / BOQ', 'Required date', 'Expected duration', 'Rental or purchase', 'Project type'].map((item) => (
-                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#F4F1EA]/60 font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#F4F1EA]/85 font-body">{item}</span></div>
                 ))}
               </div>
-              <p className="text-[13px] text-[#F4F1EA]/45 font-body leading-relaxed pt-2">The better the requirement, the better the mobilisation plan.</p>
+              <p className="text-[14px] text-[#F4F1EA]/75 font-body leading-relaxed pt-2">The better the requirement, the better the mobilisation plan.</p>
             </div>
             <div className="lg:col-span-6 flex flex-col gap-4">
-              <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Send Requirement</button>
-              <Link href="/quote#enquiry" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
-              <Link href="/capabilities/scaffolding-exports" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore Scaffolding Exports</Link>
-              <p className="text-[13px] text-[#F4F1EA]/45 font-body leading-relaxed mt-2">Scaffolding Exports is a dedicated ACCESS category for international buyers and distributors.</p>
+              <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors text-center">Send Requirement</button>
+              <Link href="/quote#enquiry" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload BOQ / Drawings</Link>
+              <Link href="/capabilities/scaffolding-exports" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Explore Scaffolding Exports</Link>
+              <p className="text-[14px] text-[#F4F1EA]/75 font-body leading-relaxed mt-2">Scaffolding Exports is a dedicated ACCESS category for international buyers and distributors.</p>
             </div>
           </div>
         </div>

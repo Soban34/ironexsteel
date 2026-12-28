@@ -90,12 +90,12 @@ export default function SteelSupply() {
           <span className="eyebrow block mb-6">Industrial Supply</span>
           <h1 className="heading-editorial text-[#F4F1EA] max-w-4xl">A Purchase Order Is Not Supply,<br />Fulfilment Is.</h1>
           <div className="mt-8 max-w-2xl space-y-4">
-            <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">IRONEX supplies steel, structural sections, pipes, plates, TMT, roofing systems and other construction materials for industrial, warehouse, infrastructure, contractor and project requirements.</p>
-            <p className="text-sm text-[#F4F1EA]/45 font-body leading-relaxed">Our role is not simply to quote a BOQ. It is to help convert that BOQ into the correct material, in the required quantity, specification and delivery sequence.</p>
+            <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">IRONEX supplies steel, structural sections, pipes, plates, TMT, roofing systems and other construction materials for industrial, warehouse, infrastructure, contractor and project requirements.</p>
+            <p className="text-sm text-[#F4F1EA]/75 font-body leading-relaxed">Our role is not simply to quote a BOQ. It is to help convert that BOQ into the correct material, in the required quantity, specification and delivery sequence.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
-            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors">Send Your BOQ</button>
-            <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.MATERIAL_SUPPLY, WHATSAPP_MESSAGES.SUPPLY_DEFAULT)} className="border border-[#25D366] text-[#25D366] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#25D366] hover:text-white transition-all">WhatsApp</button>
+            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors">Send Your BOQ</button>
+            <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.MATERIAL_SUPPLY, WHATSAPP_MESSAGES.SUPPLY_DEFAULT)} className="border border-[#25D366] text-[#25D366] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#25D366] hover:text-white transition-all">WhatsApp</button>
           </div>
         </div>
       </section>
@@ -108,44 +108,44 @@ export default function SteelSupply() {
               <span className="eyebrow block mb-4">The Real Supply Problem</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">A Requirement Can Be<br />Fulfilled And Still Hold<br />Up The Next Activity.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
                 <p>Industrial procurement often appears complete on paper before it is complete operationally.</p>
                 <p>The quotation may cover every line item. The purchase order may already be released. Most of the material may even have reached site.</p>
                 <p>But if one critical section, plate, pipe size, roofing component or specification is missing, the next activity may still be unable to begin.</p>
               </div>
               <div className="border-l border-[#C66B45] pl-5 pt-2">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-2">That is the fulfilment gap.</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-2">That is the fulfilment gap.</span>
                 <p className="text-sm text-[#101820] font-body leading-relaxed">It appears when the requirement and the delivered reality do not fully match.</p>
               </div>
               <div className="border-l border-[#D5D0C7] pl-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#6B6560] block mb-2">Core Business Problem</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#4F4A45] block mb-2">Core Business Problem</span>
                 <p className="text-base font-extrabold text-[#101820] uppercase tracking-[0.1em]">The Fulfilment Gap</p>
               </div>
             </div>
             <div className="lg:col-span-6 space-y-8">
               <div>
-                <h3 className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] mb-4">Common Causes Include</h3>
+                <h3 className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) mb-4">Common Causes Include</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D5D0C7]">
                   {['Wrong specification', 'Short quantity', 'Partial availability', 'Mixed delivery timelines', 'Missing accessories', 'Incorrect dimensions', 'Unplanned substitutions', 'Poor dispatch sequencing'].map((item, i) => (
                     <div key={item} className="bg-[#F3F0E9] p-4 flex items-start gap-3">
-                      <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="text-[13px] text-[#6B6560] font-body">{item}</span>
+                      <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                      <span className="text-[14px] text-[#4F4A45] font-body">{item}</span>
                     </div>
                   ))}
                 </div>
                 <div className="bg-[#F3F0E9] p-4 flex items-center justify-center gap-3">
                   <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 shrink-0" />
-                  <span className="text-[13px] text-[#6B6560] font-body">Multiple repeat deliveries</span>
+                  <span className="text-[14px] text-[#4F4A45] font-body">Multiple repeat deliveries</span>
                 </div>
               </div>
               <div>
-                <h3 className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] mb-3">The Result Can Be</h3>
-                <p className="text-sm text-[#6B6560] font-body leading-relaxed">rework, additional freight, idle fabrication capacity, site waiting, delayed installation and avoidable procurement follow-up.</p>
+                <h3 className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) mb-3">The Result Can Be</h3>
+                <p className="text-sm text-[#4F4A45] font-body leading-relaxed">rework, additional freight, idle fabrication capacity, site waiting, delayed installation and avoidable procurement follow-up.</p>
               </div>
               <div className="border-l border-[#C66B45] pl-5">
-                <p className="text-sm text-[#6B6560] font-body leading-relaxed">Procurement is not successful because the PO was issued.</p>
+                <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Procurement is not successful because the PO was issued.</p>
                 <p className="text-base font-extrabold text-[#101820] leading-snug mt-1">It is successful when the requirement becomes usable.</p>
-                <p className="text-[13px] text-[#6B6560] font-body mt-2">That is the problem IRONEX works to reduce.</p>
+                <p className="text-[14px] text-[#4F4A45] font-body mt-2">That is the problem IRONEX works to reduce.</p>
               </div>
             </div>
           </div>
@@ -166,18 +166,18 @@ export default function SteelSupply() {
                 <div className="bg-[#F3F0E9] h-full p-8">
                   <div className="flex items-baseline gap-3 mb-5">
                     <span className="editorial-num">{String(i + 1).padStart(2, '0')}</span>
-                    <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820]">{p.cat}</h3>
+                    <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820]">{p.cat}</h3>
                   </div>
                   <div className="space-y-2">
                     {p.items.map((it) => (
-                      <div key={it} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{it}</span></div>
+                      <div key={it} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{it}</span></div>
                     ))}
                   </div>
                 </div>
               </Reveal>
             ))}
           </div>
-          <p className="text-[13px] text-[#6B6560] font-body leading-relaxed mt-8 max-w-3xl">Supply depends on required specification, grade, size, manufacturer, quantity and current availability.</p>
+          <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed mt-8 max-w-3xl">Supply depends on required specification, grade, size, manufacturer, quantity and current availability.</p>
         </div>
       </section>
 
@@ -195,18 +195,18 @@ export default function SteelSupply() {
                 <div className="bg-[#F3F0E9] h-full p-8">
                   <div className="flex items-baseline gap-3 mb-5">
                     <span className="editorial-num">{String(i + 1).padStart(2, '0')}</span>
-                    <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820]">{p.cat}</h3>
+                    <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820]">{p.cat}</h3>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                     {p.items.map((it) => (
-                      <div key={it} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{it}</span></div>
+                      <div key={it} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{it}</span></div>
                     ))}
                   </div>
                 </div>
               </Reveal>
             ))}
           </div>
-          <p className="text-[13px] text-[#6B6560] font-body leading-relaxed mt-8 max-w-3xl">These products can support requirements across warehouses, industrial sheds, factories, workshops, commercial structures and replacement roofing projects.</p>
+          <p className="text-[14px] text-[#4F4A45] font-body leading-relaxed mt-8 max-w-3xl">These products can support requirements across warehouses, industrial sheds, factories, workshops, commercial structures and replacement roofing projects.</p>
         </div>
       </section>
 
@@ -229,8 +229,8 @@ export default function SteelSupply() {
                   return (
                     <div key={p.t} className="flex flex-col items-center gap-4 w-[calc(100%/7)]">
                       <span className={`w-2.5 h-2.5 rotate-45 transition-colors duration-300 ${passed ? 'bg-[#C66B45]' : 'bg-[#F4F1EA]/20'}`} />
-                      <span className={`text-[11px] font-extrabold transition-colors duration-300 ${passed ? 'text-[#C66B45]' : 'text-[#F4F1EA]/30'}`}>{String(i + 1).padStart(2, '0')}</span>
-                      <span className={`text-[11px] font-bold uppercase tracking-[0.12em] text-center leading-tight transition-colors duration-300 ${passed ? 'text-[#F4F1EA]' : 'text-[#F4F1EA]/30'}`}>{p.t}</span>
+                      <span className={`text-[12px] font-extrabold transition-colors duration-300 ${passed ? 'text-(color:--label)' : 'text-[#F4F1EA]/70'}`}>{String(i + 1).padStart(2, '0')}</span>
+                      <span className={`text-[12px] font-bold uppercase tracking-[0.12em] text-center leading-tight transition-colors duration-300 ${passed ? 'text-[#F4F1EA]' : 'text-[#F4F1EA]/70'}`}>{p.t}</span>
                     </div>
                   );
                 })}
@@ -238,7 +238,7 @@ export default function SteelSupply() {
             </div>
           </div>
           <div className="mt-8 border-l border-[#C66B45] pl-5 max-w-xl">
-            <p className="text-[13px] text-[#F4F1EA]/50 font-body leading-relaxed">{whoWeSupply[Math.min(whoWeSupply.length - 1, Math.floor(supplyProgress * (whoWeSupply.length - 1) + 0.001))]?.d}</p>
+            <p className="text-[14px] text-[#F4F1EA]/75 font-body leading-relaxed">{whoWeSupply[Math.min(whoWeSupply.length - 1, Math.floor(supplyProgress * (whoWeSupply.length - 1) + 0.001))]?.d}</p>
           </div>
         </div>
       </section>
@@ -256,8 +256,8 @@ export default function SteelSupply() {
               <Reveal key={s.title} delay={i * 0.05}>
                 <div className="bg-[#F3F0E9] h-full p-6 group hover:bg-[#07101A] transition-all duration-500">
                   <span className="text-2xl font-extrabold text-[#C66B45] block mb-4">{String(i + 1).padStart(2, '0')}</span>
-                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mb-3 transition-colors duration-500">{s.title}</h3>
-                  <p className="text-xs text-[#6B6560] group-hover:text-[#F4F1EA]/50 leading-relaxed font-body transition-colors duration-500">{s.desc}</p>
+                  <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mb-3 transition-colors duration-500">{s.title}</h3>
+                  <p className="text-xs text-[#4F4A45] group-hover:text-[#F4F1EA]/75 leading-relaxed font-body transition-colors duration-500">{s.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -273,7 +273,7 @@ export default function SteelSupply() {
               <span className="eyebrow block mb-4">Consolidated Project Supply</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">The Objective Is Not<br />More Products.<br />It Is A More Complete<br />Requirement.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
                 <p>A project BOQ rarely contains only one steel item. Where commercially feasible, IRONEX can evaluate consolidated supply across:</p>
               </div>
             </div>
@@ -282,15 +282,15 @@ export default function SteelSupply() {
                 {['Structural steel', 'Pipes', 'Plates', 'TMT', 'Roofing systems', 'Roofing accessories'].map((item) => (
                   <div key={item} className="flex items-center gap-3">
                     <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 shrink-0" />
-                    <span className="text-[13px] text-[#6B6560] font-body">{item}</span>
+                    <span className="text-[14px] text-[#4F4A45] font-body">{item}</span>
                   </div>
                 ))}
               </div>
               <div className="flex items-center justify-center gap-3 py-2">
                 <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 shrink-0" />
-                <span className="text-[13px] text-[#6B6560] font-body">Related construction materials</span>
+                <span className="text-[14px] text-[#4F4A45] font-body">Related construction materials</span>
               </div>
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed pt-2">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed pt-2">
                 <p>The value is not merely in reducing the number of vendors. The real benefit is improving requirement-level coordination&mdash;ensuring related materials are considered as part of the same commercial need rather than as disconnected individual orders.</p>
                 <p className="text-[#101820] font-semibold">One missing line item can hold up an entire work package.</p>
                 <p>That is why we focus on fulfilment rather than quotation count.</p>
@@ -308,16 +308,16 @@ export default function SteelSupply() {
               <span className="eyebrow block mb-4">Supply Enquiry</span>
               <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">Send The BOQ.<br /><span className="text-[#C66B45]">Let Us Understand The Full Requirement.</span></h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">For a useful commercial offer, share:</p>
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">For a useful commercial offer, share:</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                 {['Product', 'Grade', 'Size', 'Quantity', 'Preferred manufacturer', 'Delivery location', 'Required date', 'BOQ / drawing where applicable'].map((item) => (
-                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#F4F1EA]/60 font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#F4F1EA]/85 font-body">{item}</span></div>
                 ))}
               </div>
             </div>
             <div className="lg:col-span-6 flex flex-col gap-4">
-              <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Request Commercial Offer</button>
-              <button onClick={() => setIsQuoteOpen(true)} className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload Your BOQ</button>
+              <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors text-center">Request Commercial Offer</button>
+              <button onClick={() => setIsQuoteOpen(true)} className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Upload Your BOQ</button>
             </div>
           </div>
         </div>

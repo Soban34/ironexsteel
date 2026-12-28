@@ -29,10 +29,10 @@ export default function About() {
             Industrial Experience.<br />Built Into A More<br />Structured Business.
           </h1>
           <div className="mt-8 max-w-2xl space-y-4">
-            <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">
+            <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">
               IRONEX STEEL &amp; INFRA LLP was established to bring long-standing family industrial activities into a professionally structured organization designed for greater accountability, scalability and long-term growth.
             </p>
-            <p className="text-sm text-[#F4F1EA]/40 font-body leading-relaxed">
+            <p className="text-sm text-[#F4F1EA]/75 font-body leading-relaxed">
               Our focus is deliberately concentrated around businesses where we understand the material, commercial and operational realities.
             </p>
           </div>
@@ -47,7 +47,7 @@ export default function About() {
               <span className="eyebrow block mb-4">Our Story</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">IRONEX Began<br />Before The Name Did.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-5 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-5 leading-relaxed">
                 <p>The company&rsquo;s corporate identity is new. The industrial exposure behind it is not.</p>
                 <p>Our family background includes years of activity across scrap, scaffolding, steel and construction material supply, fabrication and industrial project environments.</p>
                 <p>That experience created a practical understanding of something no brochure teaches particularly well:</p>
@@ -71,24 +71,24 @@ export default function About() {
               <span className="eyebrow block mb-4">Why IRONEX Was Created</span>
               <h2 className="heading-editorial text-[#101820] text-3xl">Experience Is Valuable.<br />Systems Make It Scalable.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
                 <p>Traditional family businesses often grow around personal relationships, owner involvement, memory, informal follow-up and individual decision-making.</p>
                 <p>That can build a business. It cannot build an institution indefinitely.</p>
               </div>
             </div>
             <div className="lg:col-span-6 space-y-6">
-              <h3 className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45]">IRONEX Is Being Structured Around</h3>
+              <h3 className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label)">IRONEX Is Being Structured Around</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D5D0C7]">
                 {['Clear responsibilities', 'Better documentation', 'Commercial controls', 'Procurement systems', 'Inventory visibility', 'Compliance', 'Professional communication', 'Repeatable operating processes'].map((item, i) => (
                   <div key={i} className="bg-[#F3F0E9] p-5 flex items-start gap-3">
                     <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" />
-                    <span className="text-[13px] font-semibold text-[#101820] font-body">{item}</span>
+                    <span className="text-[14px] font-semibold text-[#101820] font-body">{item}</span>
                   </div>
                 ))}
               </div>
               <div className="border-l border-[#C66B45] pl-5 pt-2">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-2">The Objective</span>
-                <p className="text-sm text-[#6B6560] font-body leading-relaxed">Preserve the practical experience. Remove the dependency on informality.</p>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-2">The Objective</span>
+                <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Preserve the practical experience. Remove the dependency on informality.</p>
               </div>
             </div>
           </div>
@@ -105,7 +105,7 @@ export default function About() {
                 RECOVER.<br />ACCESS.<br /><span className="text-[#C66B45]">SUPPLY.</span>
               </h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">
                 These are not three random product categories. They represent three recurring requirements across industrial environments.
               </p>
             </div>
@@ -119,16 +119,16 @@ export default function About() {
               <Reveal key={b.name} delay={i * 0.08}>
                 <div className="bg-[#07101A] h-full p-8">
                   <h3 className="text-xl font-extrabold text-[#C66B45] tracking-tight">{b.name}</h3>
-                  <p className="text-[13px] text-[#F4F1EA]/60 font-body leading-relaxed mt-4">{b.desc}</p>
-                  {b.ext && <p className="text-[13px] text-[#F4F1EA]/40 font-body leading-relaxed mt-4">{b.ext}</p>}
+                  <p className="text-[14px] text-[#F4F1EA]/85 font-body leading-relaxed mt-4">{b.desc}</p>
+                  {b.ext && <p className="text-[14px] text-[#F4F1EA]/75 font-body leading-relaxed mt-4">{b.ext}</p>}
                 </div>
               </Reveal>
             ))}
           </div>
           <Reveal delay={0.2}>
             <div className="mt-10 max-w-3xl">
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">They are different businesses, but they depend on common operating foundations:</p>
-              <p className="text-[13px] uppercase tracking-[0.12em] font-bold text-[#F4F1EA]/85 font-body mt-4 leading-relaxed">
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">They are different businesses, but they depend on common operating foundations:</p>
+              <p className="text-[14px] uppercase tracking-[0.12em] font-bold text-[#F4F1EA]/85 font-body mt-4 leading-relaxed">
                 Material knowledge. Procurement. Inventory. Logistics. Commercial judgement. Execution.
               </p>
             </div>
@@ -156,8 +156,8 @@ export default function About() {
               <Reveal key={item.num} delay={i * 0.06}>
                 <div className="bg-[#F3F0E9] h-full p-8 group hover:bg-[#07101A] transition-all duration-500">
                   <span className="editorial-num">{item.num}</span>
-                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mt-3 mb-3 transition-colors duration-500">{item.title}</h3>
-                  <p className="text-xs text-[#6B6560] group-hover:text-[#F4F1EA]/50 leading-relaxed font-body transition-colors duration-500">{item.desc}</p>
+                  <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mt-3 mb-3 transition-colors duration-500">{item.title}</h3>
+                  <p className="text-xs text-[#4F4A45] group-hover:text-[#F4F1EA]/75 leading-relaxed font-body transition-colors duration-500">{item.desc}</p>
                 </div>
               </Reveal>
             ))}
@@ -176,13 +176,13 @@ export default function About() {
               <span className="eyebrow block mb-4">Our Geographical Advantage</span>
               <h2 className="heading-editorial text-[#101820] text-3xl">Built Around An<br />Industrial Ecosystem.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed">Our Uran&ndash;Raigad base places IRONEX close to:</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Our Uran&ndash;Raigad base places IRONEX close to:</p>
               <div className="grid grid-cols-2 gap-3">
                 {['JNPT / Nhava Sheva', 'Ports', 'Container freight stations', 'Warehousing clusters', 'Logistics parks', 'Industrial facilities', 'Infrastructure development', 'Major construction corridors'].map((item) => (
-                  <div key={item} className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] shrink-0" /><span className="text-[13px] text-[#6B6560] font-semibold">{item}</span></div>
+                  <div key={item} className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] shrink-0" /><span className="text-[14px] text-[#4F4A45] font-semibold">{item}</span></div>
                 ))}
               </div>
-              <div className="text-sm text-[#6B6560] font-body space-y-3 leading-relaxed pt-2">
+              <div className="text-sm text-[#4F4A45] font-body space-y-3 leading-relaxed pt-2">
                 <p>For our businesses, geography is more than an address.</p>
                 <p>It directly influences procurement, transport, inventory movement, scrap availability, project access and delivery economics.</p>
               </div>
@@ -199,18 +199,18 @@ export default function About() {
               <span className="eyebrow block mb-4">Where IRONEX Is Headed</span>
               <h2 className="heading-editorial text-[#101820] text-3xl">Build Depth Before<br />Adding Width.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed">Our long-term direction includes:</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Our long-term direction includes:</p>
             </div>
             <div className="lg:col-span-7 space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D5D0C7]">
                 {['Larger industrial procurement', 'Structured scrap recovery', 'International Scrap Imports within RECOVER', 'Stronger warehousing and yard systems', 'Greater scaffolding utilisation', 'Project-based steel supply', 'Digital inventory and commercial systems', 'Professional management', 'Deeper corporate relationships'].map((item) => (
                   <div key={item} className="bg-[#F3F0E9] p-5 flex items-start gap-3">
                     <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" />
-                    <span className="text-[13px] font-semibold text-[#101820] font-body">{item}</span>
+                    <span className="text-[14px] font-semibold text-[#101820] font-body">{item}</span>
                   </div>
                 ))}
               </div>
-              <div className="text-sm text-[#6B6560] font-body space-y-3 leading-relaxed pt-2">
+              <div className="text-sm text-[#4F4A45] font-body space-y-3 leading-relaxed pt-2">
                 <p>We are not interested in adding services simply to make the company profile longer.</p>
                 <p className="text-[#101820] font-semibold">Capability should grow before the claim does.</p>
               </div>
@@ -227,12 +227,12 @@ export default function About() {
           <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">
             Understand What We Do.<br /><span className="text-[#C66B45]">Then Decide Where We Fit.</span>
           </h2>
-          <p className="text-sm text-[#F4F1EA]/45 font-body max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm text-[#F4F1EA]/75 font-body max-w-2xl mx-auto leading-relaxed">
             Explore our businesses, operating capabilities and commercial approach&mdash;or speak with our team about a specific requirement.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
-            <Link href="/capabilities" className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Explore Our Businesses</Link>
-            <button onClick={() => setIsQuoteOpen(true)} className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all">Start A Business Discussion</button>
+            <Link href="/capabilities" className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors text-center">Explore Our Businesses</Link>
+            <button onClick={() => setIsQuoteOpen(true)} className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all">Start A Business Discussion</button>
           </div>
         </div>
       </section>

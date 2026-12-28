@@ -38,7 +38,7 @@ const paths = [
 ];
 
 const labelBase =
-  'absolute whitespace-nowrap tracking-[0.05em] text-[10px] sm:text-[11px] [font-family:Inter,system-ui,sans-serif] text-[#94A3B8]';
+  'absolute whitespace-nowrap tracking-[0.05em] text-[10px] sm:text-[12px] [font-family:Inter,system-ui,sans-serif] text-[#CBD5E1]';
 
 export default function OperatingMap() {
   return (
@@ -93,7 +93,7 @@ export default function OperatingMap() {
                 ? 'left-2.5 top-1/2 -translate-y-1/2'
                 : n.side === 'left'
                 ? 'right-2.5 top-1/2 -translate-y-1/2'
-                : 'left-1.5 bottom-2 -translate-y-full'
+                : 'left-4 sm:left-1.5 bottom-2 -translate-y-full'
             }`}
           >
             {n.name}
@@ -101,7 +101,7 @@ export default function OperatingMap() {
         </div>
       ))}
 
-      <span className="absolute bottom-3 left-4 text-[8px] uppercase tracking-[0.2em] text-[#F4F1EA]/30 [font-family:Inter,system-ui,sans-serif]">
+      <span className="absolute bottom-3 left-4 text-[9px] sm:text-[10px] uppercase tracking-[0.06em] text-[#F4F1EA]/70 [font-family:Inter,system-ui,sans-serif]">
         Operating Region / Schematic &mdash; Not To Scale
       </span>
     </div>

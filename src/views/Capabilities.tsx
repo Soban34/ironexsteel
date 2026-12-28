@@ -78,7 +78,7 @@ export default function Capabilities() {
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 relative z-10">
           <span className="eyebrow block mb-6">Behind IRONEX</span>
           <h1 className="heading-editorial text-[#F4F1EA] max-w-4xl">Capability Begins<br />Where Marketing Ends.</h1>
-          <p className="text-sm text-[#F4F1EA]/40 mt-6 max-w-xl font-body">Each division operates with its own specialised process, commercial model and leadership.</p>
+          <p className="text-sm text-[#F4F1EA]/75 mt-6 max-w-xl font-body">Each division operates with its own specialised process, commercial model and leadership.</p>
         </div>
       </section>
 
@@ -94,7 +94,7 @@ export default function Capabilities() {
                   <div className="h-56 overflow-hidden relative">
                     <img src={div.img} alt={div.title} {...imgDims(div.img)} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <div className="absolute inset-0 bg-[#07101A]/30 group-hover:bg-[#07101A]/60 transition-all duration-500" />
-                    <span className="absolute top-4 left-4 text-5xl font-extrabold text-white/20">{div.num}</span>
+                    <span className="absolute top-4 left-4 bg-[#07101A]/85 border-l-2 border-[#C66B45] px-3 py-1 text-2xl font-bold text-[#F6C3A6] [font-family:'Inter',system-ui,sans-serif]">{div.num}</span>
                   </div>
                   {/* Content */}
                   <div className="p-8 flex-1 flex flex-col">
@@ -102,12 +102,12 @@ export default function Capabilities() {
                       <div className="bg-[#C66B45] text-white p-2">
                         <Icon size={16} />
                       </div>
-                      <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45]">Division {div.num}</span>
+                      <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label)">Division {div.num}</span>
                     </div>
                     <h3 className="text-xl font-extrabold text-[#101820] group-hover:text-[#F4F1EA] mb-2 transition-colors duration-500 leading-tight">{div.title}</h3>
-                    <span className="text-[11px] text-[#6B6560] group-hover:text-[#F4F1EA]/40 uppercase tracking-[0.1em] font-bold block mb-4 transition-colors duration-500">{div.tagline}</span>
-                    <p className="text-xs text-[#6B6560] group-hover:text-[#F4F1EA]/40 leading-relaxed font-body flex-1 transition-colors duration-500">{div.desc}</p>
-                    <div className="flex items-center gap-2 mt-6 text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] group-hover:gap-3 transition-all duration-300">
+                    <span className="text-[12px] text-[#4F4A45] group-hover:text-[#F4F1EA]/75 uppercase tracking-[0.1em] font-bold block mb-4 transition-colors duration-500">{div.tagline}</span>
+                    <p className="text-xs text-[#4F4A45] group-hover:text-[#F4F1EA]/75 leading-relaxed font-body flex-1 transition-colors duration-500">{div.desc}</p>
+                    <div className="flex items-center gap-2 mt-6 text-[12px] font-bold uppercase tracking-[0.15em] text-(color:--label) group-hover:gap-3 transition-all duration-300">
                       Explore Division<ArrowRight size={14} />
                     </div>
                   </div>
@@ -126,12 +126,12 @@ export default function Capabilities() {
               <span className="eyebrow block mb-4">Physical Operating Capability</span>
               <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">Supported By Operating Infrastructure.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">IRONEX is supported by operating infrastructure in the Navi Mumbai industrial region.</p>
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">IRONEX is supported by operating infrastructure in the Navi Mumbai industrial region.</p>
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-4">Operational Use Includes</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-4">Operational Use Includes</span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                   {['Scaffolding storage', 'Scrap handling', 'Material segregation', 'Steel and construction material handling', 'Vehicle access', 'Loading / unloading coordination', 'Dispatch preparation', 'Commercial administration'].map((item) => (
-                    <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#F4F1EA]/60 font-body">{item}</span></div>
+                    <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#F4F1EA]/85 font-body">{item}</span></div>
                   ))}
                 </div>
               </div>
@@ -158,7 +158,7 @@ export default function Capabilities() {
               <span className="eyebrow block mb-4">Inventory &amp; Material Control</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Physical Businesses Need Physical Control.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
                 <p>Across our divisions, inventory directly affects execution capability.</p>
                 <p>Our operating systems continue to develop around:</p>
               </div>
@@ -167,12 +167,12 @@ export default function Capabilities() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D5D0C7]">
                 {['Stock visibility', 'Material identification', 'Issue records', 'Return records', 'Segregation', 'Quantity control', 'Movement tracking'].map((item, i) => (
                   <div key={item} className="bg-[#F3F0E9] p-4 flex items-start gap-3">
-                    <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[13px] text-[#6B6560] font-body">{item}</span>
+                    <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="text-[14px] text-[#4F4A45] font-body">{item}</span>
                   </div>
                 ))}
               </div>
-              <div className="text-sm text-[#6B6560] font-body space-y-3 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-3 leading-relaxed">
                 <p>For scaffolding, component-level control matters as much as total tonnage.</p>
                 <p>For scrap, grade-level segregation directly affects value.</p>
                 <p>For material supply, requirement-level availability affects fulfilment.</p>
@@ -190,18 +190,18 @@ export default function Capabilities() {
               <span className="eyebrow block mb-4">Logistics &amp; Material Movement</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">A Material Transaction Is Incomplete Until The Material Moves.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed">IRONEX operations involve coordination across:</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed">IRONEX operations involve coordination across:</p>
             </div>
             <div className="lg:col-span-7">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-[#D5D0C7]">
                 {['Vehicle placement', 'Loading', 'Unloading', 'Dispatch', 'Scrap lifting', 'Weighbridge coordination', 'Scaffolding mobilisation', 'Steel delivery', 'Site movement'].map((item, i) => (
                   <div key={item} className="bg-[#F3F0E9] p-4 flex items-start gap-3">
-                    <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[13px] text-[#6B6560] font-body">{item}</span>
+                    <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="text-[14px] text-[#4F4A45] font-body">{item}</span>
                   </div>
                 ))}
               </div>
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed mt-8">Our proximity to the Uran&ndash;Nhava Sheva&ndash;Navi Mumbai industrial corridor provides access to an established logistics ecosystem supporting material movement across our businesses.</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed mt-8">Our proximity to the Uran&ndash;Nhava Sheva&ndash;Navi Mumbai industrial corridor provides access to an established logistics ecosystem supporting material movement across our businesses.</p>
             </div>
           </div>
         </div>
@@ -215,24 +215,24 @@ export default function Capabilities() {
               <span className="eyebrow block mb-4">Procurement Network</span>
               <h2 className="heading-editorial text-[#F4F1EA] text-3xl lg:text-4xl">Capability Is Not Limited To What Is Sitting In One Yard.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">IRONEX develops sourcing relationships across:</p>
+              <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">IRONEX develops sourcing relationships across:</p>
               <div className="border-l border-[#C66B45] pl-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-3">Procurement Direction</span>
-                <p className="text-[13px] uppercase tracking-[0.1em] font-bold text-[#F4F1EA]/80 font-body leading-relaxed">Local Sourcing &bull; Domestic Sourcing &bull; Auctions &bull; Corporate Procurement &bull; Selected International Sourcing</p>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-3">Procurement Direction</span>
+                <p className="text-[14px] uppercase tracking-[0.1em] font-bold text-[#F4F1EA]/90 font-body leading-relaxed">Local Sourcing &bull; Domestic Sourcing &bull; Auctions &bull; Corporate Procurement &bull; Selected International Sourcing</p>
               </div>
             </div>
             <div className="lg:col-span-7 space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-[#F4F1EA]/10">
                 {['Manufacturers', 'Stockists', 'Industrial sellers', 'Auction platforms', 'Processors', 'Recyclers', 'Logistics providers', 'Contractors', 'International suppliers'].map((item, i) => (
                   <div key={item} className="bg-[#07101A] p-4 flex items-start gap-3">
-                    <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[13px] text-[#F4F1EA]/60 font-body">{item}</span>
+                    <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="text-[14px] text-[#F4F1EA]/85 font-body">{item}</span>
                   </div>
                 ))}
               </div>
-              <div className="text-sm text-[#F4F1EA]/55 font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#F4F1EA]/85 font-body space-y-4 leading-relaxed">
                 <p>This network expands our ability to evaluate larger, specialised and varied requirements.</p>
-                <p className="text-[#F4F1EA]/40">International enquiries follow the dedicated RECOVER import and ACCESS export pages, with material specifications, documentation and logistics assessed for each opportunity.</p>
+                <p className="text-[#F4F1EA]/75">International enquiries follow the dedicated RECOVER import and ACCESS export pages, with material specifications, documentation and logistics assessed for each opportunity.</p>
               </div>
             </div>
           </div>
@@ -244,35 +244,35 @@ export default function Capabilities() {
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
           <div className="mb-14 max-w-3xl">
             <span className="eyebrow block mb-2">Supporting Capability</span>
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#6B6560] block mb-6">Not Presented As A Core Business Division</span>
+            <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#4F4A45] block mb-6">Not Presented As A Core Business Division</span>
             <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Where Supply Extends<br />Into Execution.</h2>
             <div className="w-10 h-px bg-[#C66B45] my-6" />
-            <p className="text-sm text-[#6B6560] font-body leading-relaxed">The Infra side of IRONEX also includes project-support capability where the requirement aligns with our resources and experience.</p>
+            <p className="text-sm text-[#4F4A45] font-body leading-relaxed">The Infra side of IRONEX also includes project-support capability where the requirement aligns with our resources and experience.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#D5D0C7]">
             <div className="bg-[#F3F0E9] p-8">
-              <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] mb-3">Structural Fabrication</h3>
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-4">Requirements May Include</span>
+              <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] mb-3">Structural Fabrication</h3>
+              <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-4">Requirements May Include</span>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                 {['M.S. fabrication', 'Frames', 'Platforms', 'Supports', 'Roofing structures', 'Structural modifications', 'Repair fabrication', 'Shed-related works'].map((item) => (
-                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                 ))}
               </div>
-              <Link href="/capabilities/fabrication" className="inline-flex items-center gap-2 mt-6 text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] hover:gap-3 transition-all">Explore Fabrication &amp; Civil<ArrowRight size={14} /></Link>
+              <Link href="/capabilities/fabrication" className="inline-flex items-center gap-2 mt-6 text-[12px] font-bold uppercase tracking-[0.15em] text-(color:--label) hover:gap-3 transition-all">Explore Fabrication &amp; Civil<ArrowRight size={14} /></Link>
             </div>
             <div className="bg-[#F3F0E9] p-8">
-              <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] mb-3">Civil &amp; Industrial Works</h3>
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-4">Selected Requirements May Include</span>
+              <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] mb-3">Civil &amp; Industrial Works</h3>
+              <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-4">Selected Requirements May Include</span>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                 {['Industrial repairs', 'Foundations', 'PCC / RCC works', 'Flooring', 'Drainage', 'Maintenance-related civil requirements'].map((item) => (
-                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                 ))}
               </div>
             </div>
           </div>
           <div className="border-l border-[#C66B45] pl-5 mt-8 max-w-3xl">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-2">Our Position</span>
-            <div className="text-sm text-[#6B6560] font-body space-y-2 leading-relaxed">
+            <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-2">Our Position</span>
+            <div className="text-sm text-[#4F4A45] font-body space-y-2 leading-relaxed">
               <p>We do not present these activities as a fourth core business division.</p>
               <p>Requirements are evaluated selectively, with capability demonstrated through completed work.</p>
             </div>
@@ -291,21 +291,21 @@ export default function Capabilities() {
           <div className="grid grid-cols-2 md:grid-cols-5 gap-px bg-[#D5D0C7] mb-16">
             {['Ports & Logistics', 'Warehousing', 'Manufacturing', 'Construction', 'Infrastructure', 'Industrial Contractors', 'Developers', 'Fabricators', 'Metal Processing & Recycling', 'Industrial Maintenance'].map((item) => (
               <div key={item} className="bg-[#F3F0E9] p-5 text-center hover:bg-[#07101A] transition-all duration-500 group">
-                <span className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500 leading-relaxed">{item}</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500 leading-relaxed">{item}</span>
               </div>
             ))}
           </div>
 
           <div className="mb-8 max-w-3xl">
             <h3 className="heading-editorial text-[#101820] text-2xl mb-4">Proof Gallery</h3>
-            <p className="text-sm text-[#6B6560] font-body leading-relaxed">Show real operating evidence: scrap procurement, scrap loading, material segregation, scaffolding inventory, scaffolding dispatch, steel supply, vehicles, warehouse / yard, selected fabrication and selected civil work.</p>
+            <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Show real operating evidence: scrap procurement, scrap loading, material segregation, scaffolding inventory, scaffolding dispatch, steel supply, vehicles, warehouse / yard, selected fabrication and selected civil work.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#D5D0C7]">
             {proofImages.map((p, i) => (
               <Reveal key={i} delay={i * 0.05}>
                 <div className="relative overflow-hidden bg-[#07101A] group">
                   <img src={p.src} alt={p.alt} {...imgDims(p.src)} loading="lazy" decoding="async" className="w-full h-44 sm:h-52 object-cover opacity-80 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-700" />
-                  <span className="absolute bottom-3 left-3 text-[11px] font-bold uppercase tracking-[0.15em] text-[#F4F1EA] bg-[#07101A]/70 px-2 py-1">{p.alt}</span>
+                  <span className="absolute bottom-3 left-3 text-[12px] font-bold uppercase tracking-[0.15em] text-[#F4F1EA] bg-[#07101A]/70 px-2 py-1">{p.alt}</span>
                 </div>
               </Reveal>
             ))}

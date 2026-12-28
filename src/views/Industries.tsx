@@ -39,7 +39,7 @@ export default function Industries() {
         <div className="max-w-[1400px] mx-auto px-5 sm:px-8 relative z-10">
           <span className="eyebrow block mb-6">Sector-Focused Industrial Support</span>
           <h1 className="heading-editorial text-[#F4F1EA] max-w-4xl">Different Industries.<br />Different Constraints.<br />The Same Need for<br /><span className="text-[#C66B45]">Reliable Execution.</span></h1>
-          <p className="text-sm text-[#F4F1EA]/40 mt-6 max-w-xl font-body">IRONEX supports sectors where material availability, site access, safety, project coordination and operational continuity directly affect commercial performance.</p>
+          <p className="text-sm text-[#F4F1EA]/75 mt-6 max-w-xl font-body">IRONEX supports sectors where material availability, site access, safety, project coordination and operational continuity directly affect commercial performance.</p>
         </div>
       </section>
 
@@ -62,7 +62,7 @@ export default function Industries() {
                       <h3 className="text-base font-extrabold text-[#101820] group-hover:text-[#F4F1EA] transition-colors duration-500">{ind.name}</h3>
                       <div className="w-8 h-px bg-[#C66B45] mt-4" />
                     </div>
-                    <button onClick={() => setIsQuoteOpen(true)} className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] mt-6 group-hover:gap-3 transition-all duration-300">
+                    <button onClick={() => setIsQuoteOpen(true)} className="flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.15em] text-(color:--label) mt-6 group-hover:gap-3 transition-all duration-300">
                       Discuss a Requirement<ArrowRight size={12} />
                     </button>
                   </div>

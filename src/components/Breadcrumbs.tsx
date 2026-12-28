@@ -24,7 +24,7 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
 
   return (
     <nav aria-label="Breadcrumb" className="bg-[#F3F0E9] border-b border-[#101820]/10">
-      <ol className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-body uppercase tracking-[0.14em] text-[#101820]/55">
+      <ol className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-body uppercase tracking-[0.14em] text-[#101820]/75">
         <li>
           <Link href="/" className="hover:text-[#C66B45] transition-colors duration-300">
             Home
@@ -34,7 +34,7 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
           const isLast = index === items.length - 1;
           return (
             <li key={`${item.label}-${index}`} className="flex items-center gap-2">
-              <span aria-hidden="true" className="text-[#101820]/30">
+              <span aria-hidden="true" className="text-[#101820]/50">
                 /
               </span>
               {item.path && !isLast ? (
@@ -45,7 +45,7 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
                   {item.label}
                 </Link>
               ) : (
-                <span aria-current={isLast ? 'page' : undefined} className="text-[#101820]/80">
+                <span aria-current={isLast ? 'page' : undefined} className="text-[#101820]">
                   {item.label}
                 </span>
               )}

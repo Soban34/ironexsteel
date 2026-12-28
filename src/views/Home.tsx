@@ -143,19 +143,19 @@ export default function Home() {
               <div className="hero-reveal">
                 <div className="w-10 h-px bg-[#C66B45] mb-4" />
                 <h2 className="text-lg sm:text-xl font-heading leading-snug text-[#F4F1EA]/85">
-                  Three Industrial Businesses. <span className="text-[#C66B45]">One Standard of Execution.</span>
+                  Three Industrial Businesses. <span className="text-(color:--label)">One Standard of Execution.</span>
                 </h2>
               </div>
               <div className="hero-reveal space-y-4 max-w-xl">
-                <p className="text-sm text-[#F4F1EA]/60 leading-relaxed font-body">
+                <p className="text-sm text-[#F4F1EA]/85 leading-relaxed font-body">
                   IRONEX STEEL &amp; INFRA LLP is an industrial company based in Navi Mumbai, Maharashtra, operating across Scrap Procurement &amp; Processing, Scaffolding &amp; Formwork, and Construction Material &amp; Steel Supply.
                 </p>
               </div>
               <div className="hero-reveal flex flex-col sm:flex-row gap-4 pt-2">
-                <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors duration-300">
+                <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors duration-300">
                   Discuss Your Requirement
                 </button>
-                <Link href="/capabilities" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all duration-300 text-center">
+                <Link href="/capabilities" className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all duration-300 text-center">
                   Explore Our Businesses
                 </Link>
               </div>
@@ -186,9 +186,11 @@ export default function Home() {
                   <div className="absolute inset-0">
                     <img src={biz.img} alt={biz.title} {...imgDims(biz.img)} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.05]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#07101A]/55 via-[#07101A]/22 to-[#07101A]/8 group-hover:from-[#07101A]/65 group-hover:via-[#07101A]/28 group-hover:to-[#07101A]/10 transition-all duration-500" />
+                    {/* Keeps the label and title readable over bright photos */}
+                    <div className="absolute inset-x-0 top-0 h-3/5 bg-gradient-to-b from-[#07101A]/85 via-[#07101A]/50 to-transparent" />
                   </div>
                   <div className="relative z-10 flex flex-col h-full justify-center">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#DDAE97] block">{biz.num} / {biz.label}</span>
+                    <span className="w-fit bg-[#07101A]/85 border-l-2 border-[#C66B45] px-3 py-1.5 text-[12px] font-bold uppercase tracking-[0.16em] text-[#F6C3A6] [font-family:'Inter',system-ui,sans-serif]">{biz.num} / {biz.label}</span>
                     <h3 className="text-xl lg:text-2xl font-extrabold text-[#F4F1EA] mt-4 leading-tight [text-shadow:0_2px_14px_rgba(7,16,26,0.85)]">{biz.title}</h3>
                   </div>
                 </Link>
@@ -208,7 +210,7 @@ export default function Home() {
                 <span className="eyebrow block mb-6">Proof Before Promise</span>
                 <h2 className="heading-editorial text-[#101820] max-w-4xl">Industrial Trust<br />Should Be Visible.</h2>
                 <div className="w-10 h-px bg-[#C66B45] my-6" />
-                <p className="text-sm text-[#6B6560] leading-relaxed font-body max-w-xl">
+                <p className="text-sm text-[#4F4A45] leading-relaxed font-body max-w-xl">
                   Anyone can describe themselves as reliable, experienced or customer-focused. We would rather make those claims easier to verify.
                 </p>
               </Reveal>
@@ -216,7 +218,7 @@ export default function Home() {
             {/* RIGHT — stats + bullets */}
             <div className="lg:col-span-6">
               <Reveal delay={0.1}>
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C66B45] block mb-6">IRONEX Is Supported By</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-(color:--label) block mb-6">IRONEX Is Supported By</span>
               </Reveal>
               <div className="grid grid-cols-2 gap-px bg-[#D5D0C7]">
                 {[
@@ -229,7 +231,7 @@ export default function Home() {
                     <div className="bg-[#F3F0E9] h-full p-5 sm:p-6 text-left">
                       <span className="text-2xl sm:text-3xl font-extrabold text-[#C66B45] tracking-tight">{item.stat}</span>
                       <span className="text-base sm:text-lg font-extrabold text-[#101820] ml-1">{item.label}</span>
-                      <p className="text-[10px] sm:text-[11px] text-[#6B6560] uppercase tracking-[0.15em] font-bold mt-3 block leading-relaxed">{item.sub}</p>
+                      <p className="text-[12px] sm:text-[12px] text-[#4F4A45] uppercase tracking-[0.15em] font-bold mt-3 block leading-relaxed">{item.sub}</p>
                     </div>
                   </Reveal>
                 ))}
@@ -244,7 +246,7 @@ export default function Home() {
                   <Reveal key={idx} delay={idx * 0.08}>
                     <div className="flex items-start gap-3">
                       <span className="w-2 h-2 bg-[#C66B45] rotate-45 mt-2 shrink-0" />
-                      <span className="text-[13px] text-[#101820] leading-relaxed font-body">{item}</span>
+                      <span className="text-[14px] text-[#101820] leading-relaxed font-body">{item}</span>
                     </div>
                   </Reveal>
                 ))}
@@ -285,8 +287,8 @@ export default function Home() {
             {/* LEFT — ~40% */}
             <div className="lg:col-span-5">
               <Reveal>
-                <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#F4F1EA]/55 block">
-                  <span className="text-[#C66B45]">02 /</span> The Problem We Exist To Reduce
+                <span className="text-[12px] font-bold uppercase tracking-[0.25em] text-[#F4F1EA]/85 block">
+                  <span className="text-(color:--label)">02 /</span> The Problem We Exist To Reduce
                 </span>
               </Reveal>
 
@@ -304,7 +306,7 @@ export default function Home() {
             {/* RIGHT — ~60% */}
             <div className="lg:col-span-7">
               <Reveal delay={0.15}>
-                <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#C66B45] block mb-6">When operations wait:</span>
+                <span className="text-[12px] font-bold uppercase tracking-[0.25em] text-(color:--label) block mb-6">When operations wait:</span>
               </Reveal>
 
               <ul className="grid grid-cols-1 sm:grid-cols-2 border-t border-[#F4F1EA]/15">
@@ -318,7 +320,7 @@ export default function Home() {
                   'Industrial space stays occupied.',
                   'Management time gets consumed in follow-up.',
                 ].map((item, idx) => (
-                  <Reveal as="li" key={item} delay={0.2 + idx * 0.05} className="flex items-start gap-3 border-b border-[#F4F1EA]/15 py-4 text-[13px] text-[#F4F1EA]/70 font-body leading-relaxed sm:odd:border-r sm:odd:pr-8 sm:even:pl-8">
+                  <Reveal as="li" key={item} delay={0.2 + idx * 0.05} className="flex items-start gap-3 border-b border-[#F4F1EA]/15 py-4 text-[14px] text-[#F4F1EA]/90 font-body leading-relaxed sm:odd:border-r sm:odd:pr-8 sm:even:pl-8">
                     <span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" />
                     {item}
                   </Reveal>
@@ -332,7 +334,7 @@ export default function Home() {
               <p className="text-[15px] sm:text-base text-[#F4F1EA]/85 leading-relaxed font-body">
                 That is the problem IRONEX is built around.
               </p>
-              <p className="text-sm text-[#F4F1EA]/50 leading-relaxed font-body mt-4">
+              <p className="text-sm text-[#F4F1EA]/75 leading-relaxed font-body mt-4">
                 We operate at three points where timing and material directly affect operational performance:
               </p>
               <div className="mt-6 flex flex-col sm:flex-row justify-center gap-4 sm:gap-0">
@@ -341,14 +343,14 @@ export default function Home() {
                   'Access that needs to be available.',
                   'Material that needs to move in.',
                 ].map((s, i) => (
-                  <p key={s} className={`text-[13px] uppercase tracking-[0.12em] font-bold font-body text-[#F4F1EA]/90 leading-relaxed text-center sm:flex-1 ${i > 0 ? 'sm:border-l sm:border-[#F4F1EA]/15 sm:pl-6' : ''} ${i < 2 ? 'sm:pr-6' : ''}`}>
+                  <p key={s} className={`text-[14px] uppercase tracking-[0.12em] font-bold font-body text-[#F4F1EA]/90 leading-relaxed text-center sm:flex-1 ${i > 0 ? 'sm:border-l sm:border-[#F4F1EA]/15 sm:pl-6' : ''} ${i < 2 ? 'sm:pr-6' : ''}`}>
                     {s}
                   </p>
                 ))}
               </div>
               <div className="w-10 h-px bg-[#C66B45] mx-auto mt-10 mb-6" />
-              <p className="text-[15px] sm:text-base leading-relaxed font-body text-[#F4F1EA]/60">
-                The Objective Is Simple: <span className="text-[#C66B45] font-bold">To Keep industrial requirements commercially controlled and operationally moving.</span>
+              <p className="text-[15px] sm:text-base leading-relaxed font-body text-[#F4F1EA]/85">
+                The Objective Is Simple: <span className="text-(color:--label) font-bold">To Keep industrial requirements commercially controlled and operationally moving.</span>
               </p>
             </div>
           </Reveal>
@@ -363,10 +365,10 @@ export default function Home() {
               <span className="eyebrow block mb-6">How IRONEX Thinks About Business</span>
               <h2 className="heading-editorial text-[#101820]">The Rate Is Only One Part<br />Of The Transaction.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#6B6560] leading-relaxed font-body">
+              <p className="text-sm text-[#4F4A45] leading-relaxed font-body">
                 Industrial transactions are judged by the commercial outcome, not the quotation alone.
               </p>
-              <p className="text-sm text-[#6B6560] leading-relaxed font-body mt-3">
+              <p className="text-sm text-[#4F4A45] leading-relaxed font-body mt-3">
                 Before committing, we consider the factors that determine whether a requirement can actually be executed properly.
               </p>
             </div>
@@ -383,14 +385,14 @@ export default function Home() {
               <Reveal key={f.num} delay={idx * 0.06}>
                 <div className="bg-[#F3F0E9] h-full p-6 sm:p-8 lg:p-10 text-left group hover:bg-[#07101A] transition-all duration-500">
                   <span className="editorial-num">{f.num}</span>
-                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mt-3 mb-3 transition-colors duration-500">{f.title}</h3>
-                  <p className="text-xs text-[#6B6560] group-hover:text-[#F4F1EA]/50 leading-relaxed font-body transition-colors duration-500">{f.q}</p>
+                  <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-[#101820] group-hover:text-[#F4F1EA] mt-3 mb-3 transition-colors duration-500">{f.title}</h3>
+                  <p className="text-xs text-[#4F4A45] group-hover:text-[#F4F1EA]/75 leading-relaxed font-body transition-colors duration-500">{f.q}</p>
                 </div>
               </Reveal>
             ))}
           </div>
           <Reveal delay={0.15}>
-            <p className="text-sm text-[#6B6560] leading-relaxed font-body mt-10 max-w-3xl">
+            <p className="text-sm text-[#4F4A45] leading-relaxed font-body mt-10 max-w-3xl">
               That discipline applies differently across each IRONEX business.
             </p>
           </Reveal>
@@ -419,15 +421,15 @@ export default function Home() {
               ].map((st, idx) => (
                 <div key={idx} className="rtw-step flex-1 relative pt-8 min-w-0">
                   <span className="absolute top-0 left-0 w-3 h-3 rotate-45 bg-[#C66B45]" />
-                  <span className="block text-[11px] font-bold tracking-[0.18em] text-[#DDAE97]">{st.step}</span>
+                  <span className="block text-[12px] font-bold tracking-[0.18em] text-[#DDAE97]">{st.step}</span>
                   <h3 className="text-[12.5px] font-bold uppercase tracking-[0.15em] text-[#F4F1EA] mt-2">{st.title}</h3>
-                  <p className="text-[11.5px] text-[#F4F1EA]/50 leading-relaxed font-body mt-2 pr-3">{st.desc}</p>
+                  <p className="text-[12px] text-[#F4F1EA]/75 leading-relaxed font-body mt-2 pr-3">{st.desc}</p>
                 </div>
               ))}
             </div>
           </div>
           <Reveal delay={0.15}>
-            <p className="text-sm text-[#F4F1EA]/45 leading-relaxed font-body mt-10 max-w-3xl">
+            <p className="text-sm text-[#F4F1EA]/75 leading-relaxed font-body mt-10 max-w-3xl">
               Execution becomes easier when ambiguity is removed early.
             </p>
           </Reveal>
@@ -443,14 +445,14 @@ export default function Home() {
                 <span className="eyebrow block mb-6">Where We Operate</span>
                 <h2 className="heading-editorial text-[#F4F1EA] max-w-xl">Positioned Close<br />To Industrial<br />Movement.</h2>
                 <div className="w-10 h-px bg-[#C66B45] my-6" />
-                <p className="text-sm text-[#F4F1EA]/45 leading-relaxed font-body max-w-lg">
+                <p className="text-sm text-[#F4F1EA]/75 leading-relaxed font-body max-w-lg">
                   IRONEX operates from Navi Mumbai, with practical access to the wider industrial, port and logistics ecosystem surrounding:
                 </p>
               </Reveal>
               <Reveal delay={0.08}>
                 <div className="flex flex-wrap gap-3 mt-6">
                   {['Ports & CFS facilities', 'Industrial areas', 'Project corridors'].map((t) => (
-                    <span key={t} className="text-[11px] uppercase tracking-[0.12em] text-[#F4F1EA]/60 border border-[#F4F1EA]/20 px-4 py-2">
+                    <span key={t} className="text-[12px] uppercase tracking-[0.12em] text-[#F4F1EA]/85 border border-[#F4F1EA]/20 px-4 py-2">
                       {t}
                     </span>
                   ))}
@@ -458,10 +460,10 @@ export default function Home() {
               </Reveal>
               <Reveal delay={0.15}>
                 <div className="mt-8 space-y-3 max-w-lg">
-                  <p className="text-[13px] text-[#F4F1EA]/45 leading-relaxed font-body">
+                  <p className="text-[14px] text-[#F4F1EA]/75 leading-relaxed font-body">
                     Our location keeps us close to ports, warehouses, logistics facilities, industrial yards, manufacturing units, construction corridors and infrastructure activity.
                   </p>
-                  <p className="text-[13px] text-[#F4F1EA]/45 leading-relaxed font-body">
+                  <p className="text-[14px] text-[#F4F1EA]/75 leading-relaxed font-body">
                     Selected requirements can be evaluated across Maharashtra and beyond depending on business category, quantity and commercial viability.
                   </p>
                 </div>

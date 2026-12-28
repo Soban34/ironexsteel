@@ -33,12 +33,12 @@ export default function ScrapImports() {
           <span className="eyebrow block mb-6">RECOVER &mdash; Scrap Procurement &amp; Processing</span>
           <h1 className="heading-editorial text-[#F4F1EA] max-w-4xl">International<br />Scrap Imports.</h1>
           <div className="mt-8 max-w-2xl space-y-4">
-            <p className="text-sm text-[#F4F1EA]/55 font-body leading-relaxed">IRONEX evaluates international sourcing of ferrous and non-ferrous scrap within RECOVER.</p>
-            <p className="text-sm text-[#F4F1EA]/45 font-body leading-relaxed">Each opportunity is assessed against recoverable value, material suitability and the complete cost of bringing it into India.</p>
+            <p className="text-sm text-[#F4F1EA]/85 font-body leading-relaxed">IRONEX evaluates international sourcing of ferrous and non-ferrous scrap within RECOVER.</p>
+            <p className="text-sm text-[#F4F1EA]/75 font-body leading-relaxed">Each opportunity is assessed against recoverable value, material suitability and the complete cost of bringing it into India.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
-            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors">Submit Overseas Scrap Offer</button>
-            <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCRAP, WHATSAPP_MESSAGES.SCRAP_DEFAULT)} className="border border-[#25D366] text-[#25D366] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#25D366] hover:text-white transition-all">Discuss Import Opportunities</button>
+            <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors">Submit Overseas Scrap Offer</button>
+            <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCRAP, WHATSAPP_MESSAGES.SCRAP_DEFAULT)} className="border border-[#25D366] text-[#25D366] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#25D366] hover:text-white transition-all">Discuss Import Opportunities</button>
           </div>
         </div>
       </section>
@@ -51,22 +51,22 @@ export default function ScrapImports() {
               <span className="eyebrow block mb-4">Target Materials</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Ferrous And<br />Non-Ferrous Categories.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed">Acceptance depends on grade, contamination, inspection and import eligibility.</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Acceptance depends on grade, contamination, inspection and import eligibility.</p>
             </div>
             <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-px bg-[#D5D0C7]">
               <div className="bg-[#F3F0E9] p-8">
-                <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#C66B45] mb-4">Ferrous</h3>
+                <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-(color:--label) mb-4">Ferrous</h3>
                 <div className="space-y-2">
                   {['M.S. scrap', 'Heavy melting scrap', 'Structural and fabrication scrap', 'Plate and pipe cuttings', 'Stainless steel scrap'].map((item) => (
-                    <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                    <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                   ))}
                 </div>
               </div>
               <div className="bg-[#F3F0E9] p-8">
-                <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#C66B45] mb-4">Non-Ferrous</h3>
+                <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-(color:--label) mb-4">Non-Ferrous</h3>
                 <div className="space-y-2">
                   {['Copper', 'Aluminium', 'Brass', 'Nickel', 'Other industrial alloys'].map((item) => (
-                    <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                    <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                   ))}
                 </div>
               </div>
@@ -83,18 +83,18 @@ export default function ScrapImports() {
               <span className="eyebrow block mb-4">Suppliers And Source Markets</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Where We Source From.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <div className="text-sm text-[#6B6560] font-body space-y-4 leading-relaxed">
+              <div className="text-sm text-[#4F4A45] font-body space-y-4 leading-relaxed">
                 <p>We welcome offers from overseas recyclers, processors, yards and industrial sellers.</p>
                 <p>Supplier identity, material ownership, yard capability, export experience and shipment consistency are evaluated before commitment.</p>
               </div>
             </div>
             <div className="lg:col-span-7 space-y-6">
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed">Target supplier markets for evaluation include the UAE and wider Gulf, the UK and Europe, Austrailia, North America and Southeast Asia.</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Target supplier markets for evaluation include the UAE and wider Gulf, the UK and Europe, Austrailia, North America and Southeast Asia.</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-[#D5D0C7]">
                 {['The UAE and wider Gulf', 'The UK and Europe', 'Austrailia', 'North America', 'Southeast Asia'].map((item, i) => (
                   <div key={item} className="bg-[#F3F0E9] p-5 flex items-start gap-3">
-                    <span className="text-[11px] font-extrabold text-[#C66B45]">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[13px] text-[#6B6560] font-body">{item}</span>
+                    <span className="text-[12px] font-extrabold text-(color:--label)">{String(i + 1).padStart(2, '0')}</span>
+                    <span className="text-[14px] text-[#4F4A45] font-body">{item}</span>
                   </div>
                 ))}
               </div>
@@ -127,8 +127,8 @@ export default function ScrapImports() {
               <Reveal key={s.num} delay={i * 0.08}>
                 <div className="bg-[#07101A] h-full p-8">
                   <span className="editorial-num">{s.num}</span>
-                  <h3 className="text-[13px] font-bold uppercase tracking-[0.15em] text-[#C66B45] mt-4 mb-4">{s.title}</h3>
-                  <p className="text-[13px] text-[#F4F1EA]/55 font-body leading-relaxed">{s.body}</p>
+                  <h3 className="text-[14px] font-bold uppercase tracking-[0.15em] text-(color:--label) mt-4 mb-4">{s.title}</h3>
+                  <p className="text-[14px] text-[#F4F1EA]/85 font-body leading-relaxed">{s.body}</p>
                 </div>
               </Reveal>
             ))}
@@ -144,17 +144,17 @@ export default function ScrapImports() {
               <span className="eyebrow block mb-4">Overseas Supplier Enquiry</span>
               <h2 className="heading-editorial text-[#101820] text-3xl lg:text-4xl">Offer A Lot Or Discuss<br />A Recurring Import<br />Opportunity.</h2>
               <div className="w-10 h-px bg-[#C66B45] my-6" />
-              <p className="text-sm text-[#6B6560] font-body leading-relaxed">Share:</p>
+              <p className="text-sm text-[#4F4A45] font-body leading-relaxed">Share:</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
                 {['Company and yard details', 'Origin / loading port', 'Material grade', 'Photographs', 'Available quantity', 'Inspection access', 'Shipment window', 'Price basis / shipping terms'].map((item) => (
-                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[13px] text-[#6B6560] font-body">{item}</span></div>
+                  <div key={item} className="flex items-start gap-2"><span className="w-1.5 h-1.5 bg-[#C66B45] rotate-45 mt-2 shrink-0" /><span className="text-[14px] text-[#4F4A45] font-body">{item}</span></div>
                 ))}
               </div>
             </div>
             <div className="lg:col-span-6 flex flex-col gap-4">
-              <button onClick={() => setIsQuoteOpen(true)} className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center">Submit Overseas Scrap Offer</button>
-              <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCRAP, WHATSAPP_MESSAGES.SCRAP_DEFAULT)} className="border border-[#101820]/20 text-[#101820] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Discuss Import Opportunities</button>
-              <Link href="/capabilities/scrap" className="text-[11px] font-bold uppercase tracking-[0.15em] text-[#C66B45] text-center py-2 hover:tracking-[0.2em] transition-all">&larr; Back To Scrap Procurement</Link>
+              <button onClick={() => setIsQuoteOpen(true)} className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors text-center">Submit Overseas Scrap Offer</button>
+              <button onClick={() => openWhatsApp(WHATSAPP_CONTACTS.SCRAP, WHATSAPP_MESSAGES.SCRAP_DEFAULT)} className="border border-[#101820]/20 text-[#101820] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center">Discuss Import Opportunities</button>
+              <Link href="/capabilities/scrap" className="text-[12px] font-bold uppercase tracking-[0.15em] text-(color:--label) text-center py-2 hover:tracking-[0.2em] transition-all">&larr; Back To Scrap Procurement</Link>
             </div>
           </div>
         </div>
