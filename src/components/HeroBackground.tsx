@@ -38,10 +38,10 @@ export default function HeroBackground({
           className="absolute inset-0"
         />
       )}
-      {/* Brand blue wash — deliberately light so the photo stays visible */}
-      <div className="absolute inset-0 bg-[#07101A]/20" />
-      {/* Legibility gradient — copy sits on the left */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#07101A]/90 via-[#07101A]/55 to-[#07101A]/10" />
+      {/* Brand blue wash — keeps the photo visible */}
+      <div className="absolute inset-0 bg-[#07101A]/30" />
+      {/* Legibility gradient — copy fills the width on phones, sits on the left on desktop */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#07101A]/85 via-[#07101A]/75 to-[#07101A]/60 lg:from-[#07101A]/90 lg:via-[#07101A]/60 lg:to-[#07101A]/10" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#07101A]/70 via-transparent to-transparent" />
     </div>
   );

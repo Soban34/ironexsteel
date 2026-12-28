@@ -20,20 +20,20 @@ export default function NotFound() {
         <h1 className="heading-editorial text-[#F4F1EA] max-w-4xl">
           This Page Does Not<br />Exist. The Work Does.
         </h1>
-        <p className="text-sm text-[#F4F1EA]/45 mt-6 max-w-xl font-body">
+        <p className="text-sm text-[#F4F1EA]/75 mt-6 max-w-xl font-body">
           The address you followed is not part of the IRONEX site. Use the navigation below, or
           return to the homepage.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 mt-8">
           <Link
             href="/"
-            className="bg-[#C66B45] text-[#F4F1EA] font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#D47B55] transition-colors text-center"
+            className="bg-[#AB5330] text-[#F4F1EA] font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:bg-[#BC5F39] transition-colors text-center"
           >
             Back To Homepage
           </Link>
           <Link
             href="/capabilities"
-            className="border border-[#F4F1EA]/20 text-[#F4F1EA]/70 font-bold text-[11px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center"
+            className="border border-[#F4F1EA]/20 text-[#F4F1EA]/90 font-bold text-[12px] uppercase tracking-[0.15em] px-8 py-4 hover:border-[#C66B45] hover:text-[#C66B45] transition-all text-center"
           >
             View Capabilities
           </Link>
